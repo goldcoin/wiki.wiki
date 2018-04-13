@@ -1126,4 +1126,4 @@ definitively still in its early stages. By using [dollar cast averaging](https:/
 small amounts of cryptocurrency at regular intervals over time, you can avoid the risks of market
 fluctuations.
 
-**GoldCoin WhitePaper, April 2018**
+**GOLDCOIN WHITEPAPER, APRIL 2018**
