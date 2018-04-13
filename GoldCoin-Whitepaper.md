@@ -160,9 +160,10 @@ sidestep the pitfalls of antiquated fiat currency systems. GoldCoin is a unique 
 digital cash and digital gold secured by a trustless, permissionless blockchain.
 
 (^4) https://www.merriam-webster.com/dictionary/fiat
-(^5) https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic
-(^6) https://en.wikipedia.org/wiki/Zimbabwean_dollar
 
+(^5) https://en.wikipedia.org/wiki/Hyperinflation_in_the_Weimar_Republic
+
+(^6) https://en.wikipedia.org/wiki/Zimbabwean_dollar
 
 ### The Blockchain: A Distributed Public Ledger
 
@@ -296,9 +297,13 @@ Good intentions aside, private blockchains carry the threat of conflicts of inte
 the ledger from the community, they sacrifice critical public oversight.
 
 (^8) https://bgr.com/2018/01/19/bitcoin-fraud-ponzi-scheme-us-government-investigation/
+
 (^9) https://themerkle.com/the-us-government-wants-bitcoin-exchanges-to-apply-for-bank-status/
+
 (^10) [http://www.telegraph.co.uk/business/2018/01/25/bitcoin-draws-calls-regulation-davos/](http://www.telegraph.co.uk/business/2018/01/25/bitcoin-draws-calls-regulation-davos/)
+
 (^11) https://news.bitcoin.com/russia-finalizes-federal-law-cryptocurrency-regulation/
+
 (^12) [http://www.independent.co.uk/life-style/gadgets-and-tech/news/bitcoin-price-regulation-value-](http://www.independent.co.uk/life-style/gadgets-and-tech/news/bitcoin-price-regulation-value-banned-trading-exchange-latest-updates-south-korea-a8179976.html)
 
 
@@ -348,8 +353,8 @@ historical retarget times and block times, as well as historical block reward in
 2 - minute block targets thereafter
 
 (^13) https://wiki.bitcoin.com/w/Target
-(^14) https://www.goldcoin.org/block-rewards/
 
+(^14) https://www.goldcoin.org/block-rewards/
 
 504 blocks per difficulty retarget up to block 44,
 
@@ -431,10 +436,13 @@ With the total elimination of the gold standard, the government gained the power
 regardless of the reserves it actually held in the vaults at Fort Knox. The USD became a genuine
 
 (^16) https://www.mint.com/barter-system-history-the-past-and-present
+
 (^17) [http://www.pbs.org/wgbh/nova/ancient/history-money.html](http://www.pbs.org/wgbh/nova/ancient/history-money.html)
+
 (^18) https://www.debt.org/credit/predatory-lending/
-(^19) [http://atlantablackstar.com/2015/03/03/8-major-american-banks-that-got-caught-discriminating-](http://atlantablackstar.com/2015/03/03/8-major-american-banks-that-got-caught-discriminating-)
-against-black-people/
+
+(^19) [http://atlantablackstar.com/2015/03/03/8-major-american-banks-that-got-caught-discriminating-](http://atlantablackstar.com/2015/03/03/8-major-american-banks-that-got-caught-discriminating-against-black-people/)
+
 (^20) https://www.history.com/this-day-in-history/fdr-takes-united-states-off-gold-standard
 
 
@@ -530,10 +538,13 @@ anywhere, at any time and at little to no cost.
 
 (^22) https://www.theguardian.com/inequality/2018/jan/31/human-rights-new-rule-of-law-index-reveals-
 global-fall-basic-justice
+
 (^23) https://www.project-syndicate.org/commentary/brazil-hyperinflation-real-plan-lawsuits-by-camila-
 villard-duran-and-arnoldo-wald- 2018 - 02
+
 (^24) https://www.reuters.com/article/us-venezuela-unicef/unicef-sees-growing-signs-of-malnutrition-
 crisis-in-venezuela-idUSKBN1FF1OF
+
 (^25) https://www.forbes.com/sites/mikepatton/2014/04/28/is-u-s-hyperinflation-
 imminent/#31825419ad2d
 
@@ -653,6 +664,7 @@ keep their own side-chain records, solutions that split the blockchain may weake
 introduce potential inaccuracies and make users more likely to face regulatory interference.
 
 (^27) https://segwit.org/is-segwit-a-block-size-increase-705df6a8731d
+
 (^28) https://www.coindesk.com/the-risks-of-bitcoins-segregated-witness-problems-under-us-contract-law/
 
 
@@ -779,7 +791,9 @@ of remaining nodes.
 
 (^31) https://www.yours.org/content/bitcoin-s-dead-sea-scrolls---disabled-opcodes-to-be-resurrected-by-
 bit-3eea068c604c/
+
 (^32) https://www.reddit.com/r/Bitcoincash/comments/7dtdr1/0conf_what_does_it_mean/
+
 (^33) https://bitcointalk.org/index.php?topic=423.msg3819#msg3819
 
 
@@ -910,6 +924,7 @@ algorithm, which makes adjustments every 2016 blocks.^3435
 
 (^34) https://www.cryptocompare.com/coins/guides/what-is-a-kimoto-gravity-well-dark-gravity-wave-or-
 digishield/
+
 (^35) https://bitcoin.stackexchange.com/questions/21730/how-does-the-kimoto-gravity-well-regulate-
 difficulty
 
