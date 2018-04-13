@@ -64,11 +64,11 @@ GoldCoin is a peer-to-peer cryptocurrency that finally delivers on the promises 
   * [9.1 GoldCoin’s Core Value Proposition](#goldcoins-core-value-proposition)
   * [9.2 Should You Own GoldCoin?](#should-you-own-goldcoin)
   * [9.3 What About Ethereum and All Other Cryptocurrencies?](#what-about-ethereum-and-all-other-cryptocurrencies)
-  * [9.4 Restoring the Internet to Its Roots and Ushering in Web 3.0](#restoring-the-internet-to-its-roots-and-ushering-in-web-3.0)
+  * [9.4 Restoring the Internet to Its Roots and Ushering in Web 3.0](#restoring-the-internet-to-its-roots-and-ushering-in-web-30)
 
 * [10. Putting It All Into Context](#putting-it-all-into-context)
   * [10.1 How Do I Get Started Investing in GoldCoin?](#how-do-i-get-started-investing-in-goldcoin)
-  * [10.2 Is It Too Late? When Is a Good Time to Buy?](#is-it-too-late-when-is-a-good-time-t-buy)
+  * [10.2 Is It Too Late? When Is a Good Time to Buy?](#is-it-too-late-when-is-a-good-time-to-buy)
 
 ## Legal Disclaimer
 
