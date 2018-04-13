@@ -536,18 +536,13 @@ funds, and
 > Developing software designed to let people retain full control of their affairs from
 anywhere, at any time and at little to no cost.
 
-(^22) https://www.theguardian.com/inequality/2018/jan/31/human-rights-new-rule-of-law-index-reveals-
-global-fall-basic-justice
+(^22) https://www.theguardian.com/inequality/2018/jan/31/human-rights-new-rule-of-law-index-reveals-global-fall-basic-justice
 
-(^23) https://www.project-syndicate.org/commentary/brazil-hyperinflation-real-plan-lawsuits-by-camila-
-villard-duran-and-arnoldo-wald- 2018 - 02
+(^23) https://www.project-syndicate.org/commentary/brazil-hyperinflation-real-plan-lawsuits-by-camila-villard-duran-and-arnoldo-wald-2018-02
 
-(^24) https://www.reuters.com/article/us-venezuela-unicef/unicef-sees-growing-signs-of-malnutrition-
-crisis-in-venezuela-idUSKBN1FF1OF
+(^24) https://www.reuters.com/article/us-venezuela-unicef/unicef-sees-growing-signs-of-malnutrition-crisis-in-venezuela-idUSKBN1FF1OF
 
-(^25) https://www.forbes.com/sites/mikepatton/2014/04/28/is-u-s-hyperinflation-
-imminent/#31825419ad2d
-
+(^25) https://www.forbes.com/sites/mikepatton/2014/04/28/is-u-s-hyperinflation-imminent/#31825419ad2d
 
 **_GoldCoin has successfully built the world’s most perfect money. The secret was
 in coupling our globally recognized brand to a hardened, trustless protocol
@@ -618,8 +613,7 @@ purchased. In some cases, users are paying fees that are 10X to 20X more than th
 cost. If you don’t pay a high enough fee, your transaction could be delayed for days or weeks. Or
 it might never be confirmed at all.
 
-(^26) https://cointelegraph.com/news/satoshis-best-kept-secret-why-is-there-a- 1 - mb-limit-to-bitcoin-
-block-size
+(^26) https://cointelegraph.com/news/satoshis-best-kept-secret-why-is-there-a-1-mb-limit-to-bitcoin-block-size
 
 
 ### Compromised Protocol: What is Segregated Witness?
@@ -789,8 +783,7 @@ processor's broadcast would have reached most nodes. In other words, it’d be s
 propagating that the double-spender would have no hope of grabbing the needed percentage
 of remaining nodes.
 
-(^31) https://www.yours.org/content/bitcoin-s-dead-sea-scrolls---disabled-opcodes-to-be-resurrected-by-
-bit-3eea068c604c/
+(^31) https://www.yours.org/content/bitcoin-s-dead-sea-scrolls---disabled-opcodes-to-be-resurrected-by-bit-3eea068c604c/
 
 (^32) https://www.reddit.com/r/Bitcoincash/comments/7dtdr1/0conf_what_does_it_mean/
 
@@ -922,11 +915,9 @@ Golden River outperforms many self-adjusting difficulty algorithms, including Ki
 Well, or KGW. GoldCoin’s unique algorithm is also a vast improvement over the original Bitcoin
 algorithm, which makes adjustments every 2016 blocks.^3435
 
-(^34) https://www.cryptocompare.com/coins/guides/what-is-a-kimoto-gravity-well-dark-gravity-wave-or-
-digishield/
+(^34) https://www.cryptocompare.com/coins/guides/what-is-a-kimoto-gravity-well-dark-gravity-wave-or-digishield/
 
-(^35) https://bitcoin.stackexchange.com/questions/21730/how-does-the-kimoto-gravity-well-regulate-
-difficulty
+(^35) https://bitcoin.stackexchange.com/questions/21730/how-does-the-kimoto-gravity-well-regulate-difficulty
 
 
 ### Torture-tested in the Wild
