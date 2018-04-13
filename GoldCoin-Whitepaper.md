@@ -299,8 +299,7 @@ the ledger from the community, they sacrifice critical public oversight.
 (^9) https://themerkle.com/the-us-government-wants-bitcoin-exchanges-to-apply-for-bank-status/
 (^10) [http://www.telegraph.co.uk/business/2018/01/25/bitcoin-draws-calls-regulation-davos/](http://www.telegraph.co.uk/business/2018/01/25/bitcoin-draws-calls-regulation-davos/)
 (^11) https://news.bitcoin.com/russia-finalizes-federal-law-cryptocurrency-regulation/
-(^12) [http://www.independent.co.uk/life-style/gadgets-and-tech/news/bitcoin-price-regulation-value-](http://www.independent.co.uk/life-style/gadgets-and-tech/news/bitcoin-price-regulation-value-)
-banned-trading-exchange-latest-updates-south-korea-a8179976.html
+(^12) [http://www.independent.co.uk/life-style/gadgets-and-tech/news/bitcoin-price-regulation-value-](http://www.independent.co.uk/life-style/gadgets-and-tech/news/bitcoin-price-regulation-value-banned-trading-exchange-latest-updates-south-korea-a8179976.html)
 
 
 ## GoldCoin Mining: Digging Deeper Into the Concept
