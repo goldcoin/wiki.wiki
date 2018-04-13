@@ -84,19 +84,39 @@ forth  by  Satoshi  Nakamoto,  GoldCoin  sets  out  to  become  an  invaluable  
 
 # Staying True to the Original Vision 
 
-GoldCoin is  a  pure  open-source  proof-of-work  (PoW)  cryptocurrency  based  on  the  original Bitcoin protocol and first released on the bitcointalk.org public forum on May 15th, 2013, making it one of the earliest cryptocurrencies to come into existence. What  sets  GoldCoin  apart  is  the  fact  that  its  development  intimately  follows  the  ideals propounded  by  Satoshi Nakamoto,  the  anonymous  creator  of  Bitcoin,  who  strongly  advocated for on-chain-scaling. On-chain scaling ensures that “the security of the network increases as the size of the network and the amount of value that needs to be protected grows. Nakamoto used the word “gold” multiple times in his original whitepaperto describe the inner workings of his historic protocol. Gold is also a term that means value to every English speaking person on earth. Therefore,  no  better  brand  could  exist  for  a  project  wholly  dedicated  to  developing  the most secure and valuable currency ever known. No longer is humanity willing to be enslaved to the whims of banks and central authorities. Once the people of this world discover the secrets unlocked on the following pages, they won’t want US dollars, Euros, or Yen. The people of the world will demand GoldCoin.
+**GoldCoin** is a pure open-source proof-of-work (PoW) cryptocurrency based on the original Bitcoin protocol and first released on the bitcointalk.org public forum on May 15th, 2013, making it one of the earliest cryptocurrencies to come into existence. 
+
+What sets GoldCoin apart is the fact that its development intimately follows the ideals propounded by  Satoshi Nakamoto, the anonymous creator of Bitcoin,  who  strongly  advocated for on-chain-scaling. On-chain scaling ensures that “the security of the network increases as the size of the network and the amount of value that needs to be protected grows.
+
+Nakamoto used the word “gold” multiple times in his [original whitepaper](https://bitcoin.org/bitcoin.pdf) to describe the inner workings of his historic protocol. Gold is also a term that means value to every English speaking person on earth. 
+
+Therefore,  no  better  brand  could  exist  for  a  project  wholly  dedicated  to  developing  the most secure and valuable currency ever known. 
+
+No longer is humanity willing to be enslaved to the whims of banks and central authorities. Once the people of this world discover the secrets unlocked on the following pages, they won’t want US dollars, Euros, or Yen. The people of the world will demand GoldCoin.
 
 ## No Need for Third Parties
 
-Bitcoin, created in 2009, was the world’s first cryptocurrency. It was designed to be a decentralized cash payment system with no central authority   or   go-betweens.   In   addition,   its inflation   rate   and maximum supply were both guaranteed by a consensus mechanism. Nakamoto’s whitepaper drew a clear line in the sand because it “proposed a system for electronic transactions without relying on trust.” Unlike the fiat currencies of ages past, Bitcoin was indeed a currency of egalitarian intent. It was geared towards empowering users and using free and open-source, or FOSS, coding standards to create automated processes that would oversee transactions in a transparent, accessible, and more predictable fashion. In other words, free choice was baked into the fundamental mechanism of its trustless design. Classical financial systems remain enslaved to the whims of those who have the greatest wealth. The fates of their investors hurtle along strapped to the tides of fickle markets. Bitcoin promised to  level  the  playing  field  by  substituting  unadulterated  mathematics  for  corruptible  human decision making.
+Bitcoin, created in 2009, was the world’s first cryptocurrency. It was designed to be a decentralized cash payment system with no central authority   or   go-betweens.   In   addition,   its inflation   rate   and maximum supply were both guaranteed by a consensus mechanism. Nakamoto’s whitepaper drew a clear line in the sand because it “proposed a system for electronic transactions without relying on trust.”
+
+Unlike the fiat currencies of ages past, Bitcoin was indeed a currency of egalitarian intent. It was geared towards empowering users and using free and open-source, or FOSS, coding standards to create automated processes that would oversee transactions in a transparent, accessible, and more predictable fashion. In other words, free choice was baked into the fundamental mechanism of its trustless design. 
+
+Classical financial systems remain enslaved to the whims of those who have the greatest wealth. The fates of their investors hurtle along strapped to the tides of fickle markets. Bitcoin promised to  level  the  playing  field  by  substituting  unadulterated  mathematics  for  corruptible  human decision making.
 
 ## GoldCoin: Improving on Good Ideas
 
-While  its  invention  was historic,  Bitcoin  had  one weakness.  Over  time,  the project  drifted  away  from  its roots,  suffered  from  the  proliferation  of manipulatory  investments  by  traditional  financial  institutions,  and  found itself compromised; its original protocol contaminated and weakened. Bitcoin  failed  to  keep  pace  with  usage and  adoption  as  its  new  corporate handlers throttled the blockchain and publicly ridiculed the vision of its creator. They insisted that Bitcoin become a settlement layer and that separate external networks be created to handle everyday transactions. GoldCoin  rejects  the  distortions  and  deviations  that  have  caused  endless  rifts  in  the crypto community. By building on the ideals that Satoshi Nakamoto originally promoted and improving them as per our core philosophy, GoldCoin has built the world’s most secure payment system.
+While  its  invention  was historic,  Bitcoin  had  one weakness.  Over  time,  the project  drifted  away  from  its roots,  suffered  from  the  proliferation  of manipulatory  investments  by  traditional  financial  institutions,  and  found itself compromised; its original protocol contaminated and weakened. 
+
+Bitcoin  failed  to  keep  pace  with  usage and  adoption  as  its  new  corporate handlers throttled the blockchain and publicly ridiculed the vision of its creator. They insisted that Bitcoin become a settlement layer and that separate external networks be created to handle everyday transactions. 
+
+GoldCoin  rejects  the  distortions  and  deviations  that  have  caused  endless  rifts  in  the crypto community. By building on the ideals that Satoshi Nakamoto originally promoted and improving them as per our core philosophy, GoldCoin has built the world’s most secure payment system.
 
 ## GoldCoin's Unique Vision
 
-Those who want to change the world should be granted the freedom of choice to do so. Although every human must decid for themselves how to enact such changes, granting them access to novel tools gives them better options to pick from. GoldCoin is about empowering freedom of choice for those whom society traditionally relegated to the role of the  voiceless. Many projects pursue similar goals through methods like charity, STEM education funding, political action  and job creation. GoldCoin recognizes that in contemporary society, all of these processes remain trapped by an economic system that doesn’t give them the asset management power they need. GoldCoin offers access to cryptocurrency tools that promote the cultivation of personal wealth and the concepts that gave rise  to Bitcoin. By learning from  the digital money mistakes of the past and millennia of economic experimentation, this crypto asset works to give people control 
+Those who want to change the world should be granted the freedom of choice to do so. Although every human must decid for themselves how to enact such changes, granting them access to novel tools gives them better options to pick from.
+
+GoldCoin is about empowering freedom of choice for those whom society traditionally relegated to the role of the  voiceless. Many projects pursue similar goals through methods like charity, STEM education funding, political action  and job creation. GoldCoin recognizes that in contemporary society, all of these processes remain trapped by an economic system that doesn’t give them the asset management power they need. 
+
+GoldCoin offers access to cryptocurrency tools that promote the cultivation of personal wealth and the concepts that gave rise  to Bitcoin. By learning from  the digital money mistakes of the past and millennia of economic experimentation, this crypto asset works to give people control 
 over their own wealth.
 
 > GoldCoin is hard money - a super secure value store and cash payment system for the new digital world
@@ -160,34 +180,27 @@ of records: the blockchain.
 
 ### Blockchains have a few game-changing advantages
 
-```
-They're distributed among large groups of networked users so that all of the records can
-reach a consensus about who has how much cryptocurrency. This eliminates the need to
-trust the bank.
-```
-```
-Cryptography (which is where the "crypto" part of the term "cryptocurrency" originates)
+> They're distributed among large groups of networked users so that all of the records can
+reach a consensus about who has how much cryptocurrency. This eliminates the need to [trust the bank](https://www.bloomberg.com/view/articles/2016-09-09/wells-fargo-opened-a-couple-million-fake-accounts).
+
+> [Cryptography](https://en.wikipedia.org/wiki/Cryptography) (which is where the "crypto" part of the term "cryptocurrency" originates)
 makes it possible to verify the connections between different blocks and catch certain
 types of fraud automatically.
-```
-```
-Not having to store the records in one place means that you don't need to invest in a
+
+> Not having to store the records in one place means that you don't need to invest in a
 secure storage setup, such as when you place an heirloom in a bank vault.
-```
+
 ### The Cryptocurrency Wallet App Is the Account
 
 Blockchains are a kind of shared ledger technology. Each software-based wallet application uses
 secure authentication keys to access the records for a given wallet address, which is a long string
 of 26 to 35 random-looking numbers and letters, such as:
 
-```
-EFEPWnXpj3JgfzmAMZgRooSd9NQuzA2Sr
-```
-```
+**EFEPWnXpj3JgfzmAMZgRooSd9NQuzA2Sr**
+
 This is a GoldCoin(GLD) address and the QR code that goes
 with it. If someone wants to send you money using GoldCoin,
 all they need is your QR code or address.
-```
 
 ### Creating Transaction Messages
 
@@ -297,34 +310,28 @@ out a reward to the mining wallets that solve the latest block’s cryptography 
 before their peers do. To ensure that the cryptocurrency retains its worth instead of being
 devalued by inflation, the software varies key settings like:
 
-```
-The amount of the cryptocurrency that miners receive as a reward,
-```
-```
-The difficulty of the cryptocurrency problem, and
-```
-```
-The confirmation speed or amount of time needed to solve each problem and confirm a
+**>** The amount of the cryptocurrency that miners receive as a reward,
+
+**>** The difficulty of the cryptocurrency problem, and
+
+
+**>** The confirmation speed or amount of time needed to solve each problem and confirm a
 transaction.
-```
+
 Along with other settings, these simple tweaks mean that:
 
-```
-Only a certain amount of coins will ever get generated, limiting inflation,
-```
-```
-Forging the blockchain record to give yourself a lot of cash requires more effort and
+**>** Only a certain amount of coins will ever get generated, limiting inflation,
+
+**>** Forging the blockchain record to give yourself a lot of cash requires more effort and
 computer power than it's worth, and
-```
-```
-People keep mining to sustain the record and process user transactions because they
+
+**>** People keep mining to sustain the record and process user transactions because they
 know that they stand to make profits in newly generated cryptocurrency coins.
-```
-```
-Each time a transaction is confirmed, it's referred to as having been "mined."
-Every cryptocurrency coin has a preset target interval for a block to be
-confirmed.
-```
+
+> Each time a transaction is confirmed, it's referred to as having been "mined."
+> Every cryptocurrency coin has a preset target interval for a block to be
+> confirmed.
+
 ### Block Retargets and Rewards
 
 To achieve stability and low latency, the GoldCoin network tries to produce one block every two
@@ -365,9 +372,9 @@ Block 372,000 reward drops to 4 GLD
 
 **The reward is then reduced each year using the following formula:**
 
-50
-
-1. 1 + 0. 49 (푒푣푒푟푦 푦푒푎푟 푡ℎ푒푟푒푎푓푡푒푟)
+ 50
+----
+1. 1 + 0. 49 (every year thereafter)
 
 Total Blocks: 21,441,
 
@@ -386,26 +393,6 @@ of all bitcoins have been mined, while only 50 percent of all goldcoins have bee
 
 (^15) https://wiki.bitcoin.com/w/Controlled_supply
 
-
-**GoldCoin’s inflation rate is low and consistent as compared to others**
-
-Year Bitcoin Litecoin GoldCoin Dash Monero
-
-2017 4.10% 10.40% 1.46% 10.10% 15%
-
-2018 3.90% 9.50% 1.46% 8.50% 8.10%
-
-2019 3.70% 8.60% 1.46% 7.90% 4.60%
-
-2020 3.60% 4.10% 1.46% 6.80% 2.70%
-
-2022 1.70% 3.80% 1.09% 5.20% 0.92%
-
-2025 0.83% 1.70% 1.09% 3.70% 0.85%
-
-2030 0.40% 0.82% 0.73% 2.20% 0.81%
-
-
 ## GoldCoin Represents the Evolution of Money
 
 Cryptocurrency may strike you as being something totally novel and innovative. Like any great
@@ -421,7 +408,7 @@ had according to an agreement with their friend.
 
 As the seasons turned, these ancient hominids got smarter and probably grew tired of carrying
 around fruits and rocks. Some forgotten paleolithic economic genius wondered, “Why don't we
-just use seashells or beads to represent an agreed value that anyone can use to exchange for
+just [use seashells or beads](https://en.wikipedia.org/wiki/Shell_money) to represent an agreed value that anyone can use to exchange for
 material goods?” The first money was born, and eventually, people pushed the concept even
 further by switching to precious metals and paper money.
 
@@ -433,9 +420,7 @@ and the discriminatory banking practices that continue to marginalize minority a
 populations to this day.^1819
 
 Government leaders didn't always make it easier for financial systems to thrive either. For
-instance, in 1933, U.S. President Franklin D. Roosevelt took the nation off of the gold standard
-that previously let anyone exchange their U.S. dollars (USD) for gold at the Federal Reserve.^20
-This action, which followed in the footsteps of similar legislation in Great Britain, was intended
+instance, in 1933, U.S. President Franklin D. Roosevelt [took the nation off the gold standard](https://en.wikipedia.org/wiki/Executive_Order_6102) that previously let anyone exchange their U.S. dollars (USD) for gold at the Federal Reserve.^20 This action, which followed in the footsteps of similar legislation in Great Britain, was intended
 to make it easier for the government to artificially inflate the money supply and help the country
 recover from the Great Depression. It also prohibited private citizens from “hoarding” gold
 certificates, coins or bullion.
@@ -475,18 +460,15 @@ standard without the practical disadvantages or top-heavy government interferenc
 
 **GoldCoin is:**
 
-```
-Cutting through the need for payment and transfer mediums, intermediaries and
+> Cutting through the need for payment and transfer mediums, intermediaries and
 bankers,
-```
-```
-Improving global remittances by making it easy for people to send money back
+
+> Improving global remittances by making it easy for people to send money back
 home to their loved ones from other countries, and
-```
-```
-Following the lead of cryptocurrencies that are rapidly powering the way the
+
+> Following the lead of cryptocurrencies that are rapidly powering the way the
 internet does digital commerce.
-```
+
 ```
 Did the U.S. dollar become less real when it stopped being backed by gold?
 Cryptocurrency is the next step in that same evolution — to make currency more
@@ -498,8 +480,8 @@ agreed-upon medium of exchange that has some promise of scarcity. Bitcoin
 enforces its scarcity through a combination of cryptography and economic
 incentives ("cryptoeconomics"). A lot of people find that more comforting than
 relying on the good faith of a government. In math we trust."
-```
 **_- David Sacks, the original COO and product leader of PayPal_**^21
+```
 
 (^21) https://www.cnbc.com/2017/08/14/david-sacks-cryptocurrency-interview.html
 
@@ -536,17 +518,15 @@ manipulation. Since it lets anyone transact with an internet-connected device, i
 barriers to entry that make it so hard for the underserved to accumulate financial wealth. Our
 team is
 
-```
-Fully committed to the promise of letting people be their own banks,
-```
-```
-Continually working to improve the tools that allow people to store, access and transfer
+
+> Fully committed to the promise of letting people be their own banks,
+
+> Continually working to improve the tools that allow people to store, access and transfer
 funds, and
-```
-```
-Developing software designed to let people retain full control of their affairs from
+
+> Developing software designed to let people retain full control of their affairs from
 anywhere, at any time and at little to no cost.
-```
+
 (^22) https://www.theguardian.com/inequality/2018/jan/31/human-rights-new-rule-of-law-index-reveals-
 global-fall-basic-justice
 (^23) https://www.project-syndicate.org/commentary/brazil-hyperinflation-real-plan-lawsuits-by-camila-
@@ -564,46 +544,21 @@ design._**
 
 ## GoldCoin vs. Other Cryptocurrencies
 
-```
-Feature Bitcoin (BTC) Litecoin (LTC) GoldCoin (GLD)
-```
-```
-Confirmation Speed 10 Minutes 2.5 Minutes 2 Minutes
-Instant Transactions (0-Conf) No No Yes
-```
-```
-SegWit Free No No Yes
-```
-```
-51% Defense System No No Yes
-```
-```
-On-Chain Scaling No No Yes
-```
-```
-Difficulty Retarget 2016 Blocks 2016 Blocks Each Block
-Block Size 1 MB 1 MB 2 MB
-Satoshi's Vision No No Yes
-Multi-Pool Resistant No No Yes
-Free Transactions No No Yes
-```
 Although cryptocurrencies like Bitcoin were widely hailed for their innovative nature, many fell
 prey to problems over time. As the ways people used wallets, mining computers and
 cryptocurrencies evolved, so did the need for novel technological solutions to unanticipated
 issues. Big challenges for cryptocurrencies like Bitcoin include the fact that:
 
-```
-Transactions take longer than they should, so investors find it harder to sustain profitable
+
+> Transactions take longer than they should, so investors find it harder to sustain profitable
 portfolios as currency prices change,
-```
-```
-Relatively weak algorithms expose the system to theft by allowing an attacker to double-
+
+> Relatively weak algorithms expose the system to theft by allowing an attacker to double-
 spend funds on a single address, and
-```
-```
-Limited block capacities make it hard for some cryptocurrencies to scale up and meet
+
+> Limited block capacities make it hard for some cryptocurrencies to scale up and meet
 demand as more users try to place transactions.
-```
+
 ### Breaking Bad: Throttling the Blockchain
 
 From the start, Bitcoin was designed to scale on-chain. It was intended to be a cash payment
@@ -640,7 +595,7 @@ While it is true that full nodes would eventually require high-end computers, mi
 capitalist enterprise and commercial mining operators will always compete for a share of
 network revenue.
 
-### Transaction Backlog and Rising Fees..........................................................................................................
+### Transaction Backlog and Rising Fees
 
 When there isn’t enough capacity on the network to handle transaction demand, users are
 required to pay growing fees in order to compete for limited block space. The has led to the
@@ -854,8 +809,7 @@ utility, namely, the ability to be accessed or exchanged reliably and freely.
 Paper money, commonly referred to as soft money, would be next to worthless if it was just
 paper. Coinage, on the other hand, is known as hard money because coins are actual assets that
 bear their own intrinsic value pegged to the worth of the precious metals that comprise them.
-True, both assets have fungibility, or the quality of individual units being interchangeable, such
-as when someone trades one dollar for another. This may not be enough, however.
+True, both assets have [fungibility](https://en.wikipedia.org/wiki/Fungibility), or the quality of individual units being interchangeable, such as when someone trades one dollar for another. This may not be enough, however.
 
 Traditional soft and hard money are both relatively weak long-term value stores. Their worth
 rests in the hands of people who have vested interests in ensuring that they profit from
@@ -909,8 +863,7 @@ solve.
 
 Even the fastest modern computers still operate at predictable rates. For instance, your laptop
 or phone runs at a certain number of GHz or MHz, and a supercomputer can perform a specific
-number of basic floating-point math operations per second, or FLOPS. Given that these machines
-are rate-limited, it's possible to intelligently estimate how long it will take each one to solve each
+number of [basic floating-point math operations per second, or FLOPS](https://en.wikipedia.org/wiki/FLOPS). Given that these machines are rate-limited, it's possible to intelligently estimate how long it will take each one to solve each
 block. From there, the network determines how many machines are working on the problem and
 corrects the difficulty variables as needed.
 
@@ -1022,9 +975,10 @@ block simultaneously, some nodes may receive one or the other first. In that
 case, they work on the first one they received, but save the other branch in case
 it becomes longer. The tie will be broken when the next proof-of-work is found
 and one branch becomes longer; the nodes that were working on the other
-branch will then switch to the longer one."_**
+branch will then switch to the longer one.
 
-**_- Satoshi Nakamoto_**
+**_- Satoshi Nakamoto_**"_**
+
 
 
 ### How 51 Percent Attacks Work
@@ -1070,7 +1024,7 @@ network later. Since individual wallets can only propagate their solutions so fa
 to control the network have to work much harder to spread their results and gain a false
 consensus.
 
-GoldCoin's 51 percent defense works in conjunction with the Golden River algorithm to reduce
+[GoldCoin's 51% percent defense](https://www.goldcoin.org/documents/GoldCoin_0.7_51percent_defense_october_11_2013.pdf) works in conjunction with the Golden River algorithm to reduce
 the profitability of multipools. It also minimizes the network influence wielded by large miners
 or bad actors who have significant hash power when they leave. Difficulty climbs slowly when
 someone tries to launch a large-scale assault as the 51% defense limits mining profitability.
@@ -1133,9 +1087,7 @@ Google built business models that the spies of the 1960s would be proud of: Gath
 became the name of the game, and centralized corporate data centers made the process easier
 than ever.
 
-Today, users want to be in charge. In the wake of massive public battles over net neutrality and
-controversial laws like SOPA, people are tired of having to trust multinational conglomerates and
-for-profit entities with their economic fates.
+Today, users want to be in charge. In the wake of massive public battles over [net neutrality](https://en.wikipedia.org/wiki/Net_neutrality) and [controversial laws like SOPA](https://en.wikipedia.org/wiki/Stop_Online_Piracy_Act), people are tired of having to trust multinational conglomerates and for-profit entities with their economic fates.
 
 ```
 Distributed, decentralized systems have an inherent power that literally
@@ -1143,10 +1095,10 @@ obsoletes centralized systems. This is obvious even to the most casual observer.
 We have known this for decades. It was not until the arrival of the blockchain,
 however, that we had a tool capable of melding "decentralized" and
 "distributed" into a single unit within which no central authority whatsoever was
-necessary."
-```
-**_- John McAfee_**
+necessary.
 
+**_- John McAfee_**"
+```
 
 ## Putting It All Into Context
 
@@ -1162,14 +1114,13 @@ interact with the blockchain on a daily basis without even knowing it.
 ### How Do I Get Started Investing in GoldCoin?
 
 The GoldCoin wallet application makes it simple to set up an account. From there, you can
-purchase goldcoins using exchanges like Cryptopia, Bittrex and TradeSatoshi. Tools like
-Coinmarketcap facilitate in-depth performance tracking.
+purchase goldcoins using exchanges like [Cryptopia](https://www.cryptopia.co.nz/), [Bittrex](https://bittrex.com/) and [TradeSatoshi](https://tradesatoshi.com/Exchange?market=GLD_BTC). Tools like [Coinmarketcap](https://coinmarketcap.com/) facilitate in-depth performance tracking.
 
 ### Is It Too Late? When Is a Good Time to Buy?
 
 The valuations of Bitcoin and other crypto assets are significantly higher today than they were
 when they first hit the scene. It's important to remember, however, that cryptocurrency is
-definitively still in its early stages. By using dollar cost averaging strategies where you purchase
+definitively still in its early stages. By using [dollar cast averaging](https://www.investopedia.com/terms/d/dollarcostaveraging.asp) strategies where you purchase
 small amounts of cryptocurrency at regular intervals over time, you can avoid the risks of market
 fluctuations.
 
