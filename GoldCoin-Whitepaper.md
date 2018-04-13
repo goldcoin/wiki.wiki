@@ -206,7 +206,7 @@ Amount: The amount of cryptocurrency to be sent.
 ```
 Output: The recipient’s address.
 ```
-### 2.8 Broadcasting Transaction Messages
+### Broadcasting Transaction Messages
 
 After your wallet has created a message about the transfer, the wallet app will broadcast the
 information to the other wallet apps on the network.
@@ -242,7 +242,7 @@ agreement that the transaction was sent and confirmed. From there, the process r
 new transactions, ensuring a continuous, unbroken record that stretches back all the way to the
 beginning of the currency’s lifetime.
 
-### No Private Blockchains: Keeping the Record Accessible
+### No Private Blockchains: Keeping the Record Accesible
 
 Some cryptocurrency organizations dilute their currency’s independence by implementing
 private blockchain technologies. Although many of these groups would claim that their actions
