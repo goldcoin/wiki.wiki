@@ -1125,7 +1125,7 @@ purchase goldcoins using exchanges like [Cryptopia](https://www.cryptopia.co.nz/
 
 The valuations of Bitcoin and other crypto assets are significantly higher today than they were
 when they first hit the scene. It's important to remember, however, that cryptocurrency is
-definitively still in its early stages. By using [dollar cast averaging](https://www.investopedia.com/terms/d/dollarcostaveraging.asp) strategies where you purchase
+definitively still in its early stages. By using [dollar cost averaging](https://www.investopedia.com/terms/d/dollarcostaveraging.asp) strategies where you purchase
 small amounts of cryptocurrency at regular intervals over time, you can avoid the risks of market
 fluctuations.
 
