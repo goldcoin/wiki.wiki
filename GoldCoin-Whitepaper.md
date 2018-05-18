@@ -72,10 +72,7 @@ GoldCoin is a peer-to-peer cryptocurrency that finally delivers on the promises 
 
 ## Legal Disclaimer
 
-This white paper does not constitute investment or legal advice. By downloading or reading it, 
-you agree that if you use any of the information contained wi
-thin, you are solely responsible for 
-any and all outcomes, gains or losses that you might experience.
+This white paper does not constitute investment or legal advice. By downloading or reading it, you agree that if you use any of the information contained within, you are solely responsible for any and all outcomes, gains or losses that you might experience.
 
 ## Abstract
 
