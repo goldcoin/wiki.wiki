@@ -196,6 +196,8 @@ of 26 to 35 random-looking numbers and letters, such as:
 
 **EFEPWnXpj3JgfzmAMZgRooSd9NQuzA2Sr**
 
+![](https://github.com/goldcoin/wiki/blob/master/goldcoinqr.png)
+
 This is a GoldCoin(GLD) address and the QR code that goes
 with it. If someone wants to send you money using GoldCoin,
 all they need is your QR code or address.
