@@ -1,1 +1,3 @@
-Go to the [Whitepaper](https://github.com/goldcoin/wiki/wiki/GoldCoin-Whitepaper)
+# Welcome to the GoldCoin Wiki
+
+This is the community maintained wiki for Goldcoin and home of the GoldCoin Whitepaper.
