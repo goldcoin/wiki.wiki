@@ -255,7 +255,7 @@ agreement that the transaction was sent and confirmed. From there, the process r
 new transactions, ensuring a continuous, unbroken record that stretches back all the way to the
 beginning of the currency’s lifetime.
 
-### No Private Blockchains: Keeping the Record Accesible
+### No Private Blockchains: Keeping the Record Accessible
 
 Some cryptocurrency organizations dilute their currency’s independence by implementing
 private blockchain technologies. Although many of these groups would claim that their actions
@@ -353,9 +353,9 @@ historical retarget times and block times, as well as historical block reward in
 
 (^14) https://www.goldcoin.org/block-rewards/
 
-504 blocks per difficulty retarget up to block 44,
+504 blocks per difficulty retarget up to block 44,999
 
-60 blocks per difficulty retarget up to block 248,
+60 blocks per difficulty retarget up to block 248,000
 
 Difficulty retargets each block thereafter
 
@@ -377,11 +377,11 @@ Block 372,000 reward drops to 4 GLD
 
 _50 divided by (1.1 + 0.49*every year thereafter)_
 
-Total Blocks: 21,441,
+Total Blocks: 21,441,000
 
 Total Premine: Zero (not premined)
 
-Total Coins: 72,245,
+Total Coins: 72,245,700
 
 The block reward ends in the year 2100, approximately. The transaction fees will support miners
 thereafter.
