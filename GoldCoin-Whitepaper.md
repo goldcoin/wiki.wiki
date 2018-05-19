@@ -375,9 +375,7 @@ Block 372,000 reward drops to 4 GLD
 
 **The reward is then reduced each year using the following formula:**
 
- 50
-----
-1. 1 + 0. 49 (every year thereafter)
+_50 divided by (1.1 + 0.49*every year thereafter)_
 
 Total Blocks: 21,441,
 
