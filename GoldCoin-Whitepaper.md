@@ -180,14 +180,14 @@ of records: the blockchain.
 
 ### Blockchains have a few game-changing advantages
 
-> They're distributed among large groups of networked users so that all of the records can
+\> They're distributed among large groups of networked users so that all of the records can
 reach a consensus about who has how much cryptocurrency. This eliminates the need to [trust the bank](https://www.bloomberg.com/view/articles/2016-09-09/wells-fargo-opened-a-couple-million-fake-accounts).
 
-> [Cryptography](https://en.wikipedia.org/wiki/Cryptography) (which is where the "crypto" part of the term "cryptocurrency" originates)
+\> [Cryptography](https://en.wikipedia.org/wiki/Cryptography) (which is where the "crypto" part of the term "cryptocurrency" originates)
 makes it possible to verify the connections between different blocks and catch certain
 types of fraud automatically.
 
-> Not having to store the records in one place means that you don't need to invest in a
+\> Not having to store the records in one place means that you don't need to invest in a
 secure storage setup, such as when you place an heirloom in a bank vault.
 
 ### The Cryptocurrency Wallet App Is the Account
