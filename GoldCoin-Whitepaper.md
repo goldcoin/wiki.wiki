@@ -226,6 +226,8 @@ Output: The recipient’s address.
 After your wallet has created a message about the transfer, the wallet app will broadcast the
 information to the other wallet apps on the network.
 
+![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/your_wallet.png)
+
 (^7) https://medium.com/@rilcoin/how-a-bitcoin-transaction-works-edeb3282a
 
 
