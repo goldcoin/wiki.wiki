@@ -250,8 +250,8 @@ meets all of the rules that the network requires.
 
 ![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/miner_wallet.png)
 
-Once the answer has been produced by a miner, the completed block is broadcast across the
-network.
+**Once the answer has been produced by a miner, the completed block is broadcast across the**
+**network.**
 
 ![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/solved_block.png)
 
