@@ -990,13 +990,10 @@ In 51 percent attacks, a bad miner takes advantage of the consensus mechanism by
 block's math problem in secret and then racing to solve the problems associated with the next
 blocks after that.
 
-```
-If the bad actor’s hardware can keep getting way ahead, it just has to
-wait until the other miners publish the answer to the problem that it
-originally solved in secret. Then, it publicizes its answer with a longer
-record of subsequent answers to fool the network into thinking that
-it should switch to the longest solution.
-```
+![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/bad_actor.png)
+
+_If the bad actor’s hardware can keep getting way ahead, it just has to wait until the other miners publish the answer to the problem that it originally solved in secret. Then, it publicizes its answer with a longer record of subsequent answers to fool the network into thinking that it should switch to the longest solution._
+
 This is called a 51 percent attack because someone could accomplish it by gaining control of the
 51 percent of all mining computers needed to indicate majority consensus. Because these bad
 actors would also control the record, they could then double-spend the same currency without
