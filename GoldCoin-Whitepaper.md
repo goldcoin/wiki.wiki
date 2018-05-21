@@ -969,7 +969,7 @@ at the nearly the same time?
 
 ![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/node_ch.png)
 
-_**The other computers in your section of the network might see your solution as the right answer while those in your mining competitor's vicinity might be inclined to go with theirs.**_
+**The other computers in your section of the network might see your solution as the right answer while those in your mining competitor's vicinity might be inclined to go with theirs.**
 
 The answer lies in achieving a majority consensus. If the blockchain splits into two competing
 chains based on different solutions, individual miners can try to solve the new problems
@@ -978,19 +978,11 @@ solutions, then that problem is more likely to get solved first, which would add
 that version of the chain. When one of two competing chains grows longer, it becomes the official
 chain, and miners automatically switch because it's the longest.
 
-```
-What Happens with Competing Blockchains
-```
+**What Happens with Competing Blockchains:**
 
 ![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/blockchain.png)
 
-> "Nodes always consider the longest chain to be the correct one and will keep
-> working on extending it. If two nodes broadcast different versions of the next
-> block simultaneously, some nodes may receive one or the other first. In that
-> case, they work on the first one they received, but save the other branch in case
-> it becomes longer. The tie will be broken when the next proof-of-work is found
-> and one branch becomes longer; the nodes that were working on the other
-> branch will then switch to the longer one." ~ Satoshi Nakamoto
+Nodes always consider the longest chain to be the correct one and will keep working on extending it. If two nodes broadcast different versions of the next block simultaneously, some nodes may receive one or the other first. In that case, they work on the first one they received, but save the other branch in case it becomes longer. The tie will be broken when the next proof-of-work is found and one branch becomes longer; the nodes that were working on the other branch will then switch to the longer one.
 
 ### How 51 Percent Attacks Work
 
