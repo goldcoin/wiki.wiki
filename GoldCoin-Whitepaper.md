@@ -210,6 +210,8 @@ go to your wallet app and enter their address along with the amount that you wan
 pressing send, your wallet app will create a message about the transaction that includes three
 important details^7 :
 
+![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/transaction_messages.jpg)
+
 ```
 Input: The sender’s address.
 ```
