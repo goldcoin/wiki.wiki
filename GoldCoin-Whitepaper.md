@@ -253,6 +253,8 @@ meets all of the rules that the network requires.
 Once the answer has been produced by a miner, the completed block is broadcast across the
 network.
 
+![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/solved_block.png)
+
 Each wallet app easily checks the work and confirms that everything matches up. Then, the
 transaction gets added to the blockchain in a new block. All wallets will then show that this
 transaction has one confirmation. Once all of the wallets receive this new block, they are all in
