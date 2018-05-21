@@ -401,6 +401,8 @@ of all bitcoins have been mined, while only 50 percent of all goldcoins have bee
 
 (^15) https://wiki.bitcoin.com/w/Controlled_supply
 
+![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/comparison.png)
+
 ## GoldCoin Represents the Evolution of Money
 
 Cryptocurrency may strike you as being something totally novel and innovative. Like any great
