@@ -118,7 +118,7 @@ GoldCoin is about empowering freedom of choice for those whom society traditiona
 GoldCoin offers access to cryptocurrency tools that promote the cultivation of personal wealth and the concepts that gave rise  to Bitcoin. By learning from  the digital money mistakes of the past and millennia of economic experimentation, this crypto asset works to give people control 
 over their own wealth.
 
-> GoldCoin is hard money - a super secure value store and cash payment system for the new digital world
+> _**GoldCoin is hard money - a super secure value store and cash payment system for the new digital world**_
 
 ## Demystifying GoldCoin and Cryptocurrency
 
