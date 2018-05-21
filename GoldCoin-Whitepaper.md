@@ -248,6 +248,7 @@ transactions. Next, these miners will attempt to solve a difficult mathematical 
 problem. This process proves that the miner has verified that every transaction in the block
 meets all of the rules that the network requires.
 
+![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/miner_wallet.png)
 
 Once the answer has been produced by a miner, the completed block is broadcast across the
 network.
