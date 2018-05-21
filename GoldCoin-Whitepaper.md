@@ -967,6 +967,7 @@ are designed to accept only one solution and incorporate it as the building bloc
 remainder of the chain, but what happens if you and another miner publish different solutions
 at the nearly the same time?
 
+![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/node_ch.png)
 
 ```
 The other computers in your section of the network might see your
