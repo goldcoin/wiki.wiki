@@ -399,7 +399,7 @@ GoldCoin’s inflation rate ensures that the market will not become saturated wi
 coins and that coin distribution will be balanced across future generations. More than 80 percent
 of all bitcoins have been mined, while only 50 percent of all goldcoins have been mined.^15
 
-_**GoldCoin's inflation rate is slow and consistent as compared to others.**_
+**GoldCoin's inflation rate is slow and consistent as compared to others:**
 
 ![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/comparison_ch.png)
 
