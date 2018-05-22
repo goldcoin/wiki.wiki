@@ -493,13 +493,15 @@ news headlines, others recognize their true power. In nations whose economic sys
 stagnated for years, cryptocurrency holds the tantalizing lure of an escape from onerous fiscal
 regimes.
 
+
+
 Countries that suffer from hyperinflation face countless problems. Whether their plights are the
 results of decades of misguided monetary policies or infrastructural deficiencies, global citizens
 who struggle under such systems must contend with extreme price fluctuations that make it hard
 to survive, with some inflationary events even carrying dangers like malnutrition, violence and
 human rights abuses.^222324
 
-> _**With GoldCoin, money is stronger, and our freedom is ensured. We finally have a borderless, trustless, permissionless payment system: a gift for the entire world. The time has come for us as a people to begin winning again.**_
+> _**"With GoldCoin, money is stronger, and our freedom is ensured. We finally have a borderless, trustless, permissionless payment system: a gift for the entire world. The time has come for us as a people to begin winning again."**_
 
 In the modern world, it’s not uncommon for those who've already spent years trying to
 accumulate wealth to suddenly find their efforts gone to waste when they're unable to make
