@@ -270,10 +270,8 @@ raise two glaring problems:
     for creating Bitcoin.
 2. It’s impossible to know whether a third-party is trustworthy.
 
-```
-These aren’t the only problems with private blockchains. When one party
-controls the ledger, all network participants are at the mercy of that party.
-```
+_**These aren’t the only problems with private blockchains. When one party controls the ledger, all network participants are at the mercy of that party.**_
+
 If a government official or legislator suddenly decides that it’s politically expedient to prohibit
 the general use of cryptocurrency so that they can acquire a massive market share before
 profiting from currency speculation, all they have to do is target the central “trusted” authority
