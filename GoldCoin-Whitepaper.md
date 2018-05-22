@@ -640,10 +640,8 @@ between two users when one user creates a special transaction in the blockchain 
 amount of coins that funds a new multisig address. The users can then send coins to each other
 and to other users that are also connected via other channels.
 
-```
-Throttling the main chain and forcing Bitcoin transactions onto external
-networks creates operational dependency and effectively breaks autonomy.
-```
+> _**"Throttling the main chain and forcing Bitcoin transactions onto external networks creates operational dependency and effectively breaks autonomy."**_
+
 These transactions are not recorded in the blockchain, and unlike on-chain transactions,
 recipients must be online to receive payments. By forcing independent parties or networks to
 keep their own side-chain records, solutions that split the blockchain may weaken the system,
