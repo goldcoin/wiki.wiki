@@ -468,13 +468,13 @@ standard without the practical disadvantages or top-heavy government interferenc
 
 **GoldCoin is:**
 
-> Cutting through the need for payment and transfer mediums, intermediaries and
+* Cutting through the need for payment and transfer mediums, intermediaries and
 bankers,
 
-> Improving global remittances by making it easy for people to send money back
+* Improving global remittances by making it easy for people to send money back
 home to their loved ones from other countries, and
 
-> Following the lead of cryptocurrencies that are rapidly powering the way the
+* Following the lead of cryptocurrencies that are rapidly powering the way the
 internet does digital commerce.
 
 ```
