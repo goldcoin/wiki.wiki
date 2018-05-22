@@ -1112,4 +1112,6 @@ definitively still in its early stages. By using [dollar cost averaging](https:/
 small amounts of cryptocurrency at regular intervals over time, you can avoid the risks of market
 fluctuations.
 
+![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/footer.png)
+
 **GOLDCOIN WHITEPAPER, MAY 2018**
