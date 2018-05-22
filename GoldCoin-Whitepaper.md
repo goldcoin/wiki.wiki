@@ -535,6 +535,8 @@ funds, and
 * Developing software designed to let people retain full control of their affairs from
 anywhere, at any time and at little to no cost.
 
+***
+
 (^22) https://www.theguardian.com/inequality/2018/jan/31/human-rights-new-rule-of-law-index-reveals-global-fall-basic-justice
 
 (^23) https://www.project-syndicate.org/commentary/brazil-hyperinflation-real-plan-lawsuits-by-camila-villard-duran-and-arnoldo-wald-2018-02
