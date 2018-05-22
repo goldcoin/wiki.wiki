@@ -506,11 +506,8 @@ who struggle under such systems must contend with extreme price fluctuations tha
 to survive, with some inflationary events even carrying dangers like malnutrition, violence and
 human rights abuses.^222324
 
-```
-With GoldCoin, money is stronger, and our freedom is ensured. We finally have
-a borderless, trustless, permissionless payment system: a gift for the entire
-world. The time has come for us as a people to begin winning again.
-```
+> _**With GoldCoin, money is stronger, and our freedom is ensured. We finally have a borderless, trustless, permissionless payment system: a gift for the entire world. The time has come for us as a people to begin winning again.**_
+
 In the modern world, it’s not uncommon for those who've already spent years trying to
 accumulate wealth to suddenly find their efforts gone to waste when they're unable to make
 purchases. Sadly, the solutions proposed by traditional banking systems rarely promise anything
