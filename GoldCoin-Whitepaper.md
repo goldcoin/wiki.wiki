@@ -456,11 +456,8 @@ with your money, you won't hold onto cash: Diversified portfolios that contain a
 precious metals, stocks and other property help you avoid the inevitable swings that fiat
 currency is known for.
 
-```
-Humanity has grown tired of being enslaved by an unfair and corrupt fractional
-reserve banking system and will tolerate strangulating inflationary theft no
-more.
-```
+> _**Humanity has grown tired of being enslaved by an unfair and corrupt fractional reserve banking system and will tolerate strangulating inflationary theft no more.**_
+
 True, the USD is the world's stablest currency for everyday transactions, but it can't compete
 when it comes to building long-term wealth by storing value online. GoldCoin's developers
 specifically set out to create a cryptocurrency asset that provides the benefits of the old gold
