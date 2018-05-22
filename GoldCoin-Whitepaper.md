@@ -527,12 +527,12 @@ barriers to entry that make it so hard for the underserved to accumulate financi
 team is
 
 
-> Fully committed to the promise of letting people be their own banks,
+* Fully committed to the promise of letting people be their own banks,
 
-> Continually working to improve the tools that allow people to store, access and transfer
+* Continually working to improve the tools that allow people to store, access and transfer
 funds, and
 
-> Developing software designed to let people retain full control of their affairs from
+* Developing software designed to let people retain full control of their affairs from
 anywhere, at any time and at little to no cost.
 
 (^22) https://www.theguardian.com/inequality/2018/jan/31/human-rights-new-rule-of-law-index-reveals-global-fall-basic-justice
