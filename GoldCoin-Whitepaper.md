@@ -430,9 +430,7 @@ to make it easier for the government to artificially inflate the money supply an
 recover from the Great Depression. It also prohibited private citizens from “hoarding” gold
 certificates, coins or bullion.
 
-The year 1971 saw U.S. President Richard Nixon put the final nail in the gold standard's coffin.
-With the total elimination of the gold standard, the government gained the power to print money
-regardless of the reserves it actually held in the vaults at Fort Knox. The USD became a genuine
+The year 1971 saw U.S. President Richard Nixon put the final nail in the gold standard's coffin.With the total elimination of the gold standard, the government gained the power to print money regardless of the reserves it actually held in the vaults at Fort Knox. The USD became a genuine fiat currency, and those who already had wealth gained even more power to decide what money could buy according to their whims.
 
 (^16) https://www.mint.com/barter-system-history-the-past-and-present
 
@@ -444,9 +442,7 @@ regardless of the reserves it actually held in the vaults at Fort Knox. The USD 
 
 (^20) https://www.history.com/this-day-in-history/fdr-takes-united-states-off-gold-standard
 
-
-fiat currency, and those who already had wealth gained even more power to decide what money
-could buy according to their whims.
+***
 
 ### GoldCoin vs. USD
 
