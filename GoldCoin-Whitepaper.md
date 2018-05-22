@@ -211,13 +211,13 @@ important details^7 :
 ![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/transaction_messages.png)
 
 ```
-Input: The sender’s address.
+**Input:** The sender’s address.
 ```
 ```
-Amount: The amount of cryptocurrency to be sent.
+**Amount:** The amount of cryptocurrency to be sent.
 ```
 ```
-Output: The recipient’s address.
+**Output:** The recipient’s address.
 ```
 ### Broadcasting Transaction Messages
 
