@@ -231,13 +231,11 @@ information to the other wallet apps on the network.
 
 Upon receiving your transaction message, wallet apps across the network use cryptography to:
 
-```
-Verify that the sender’s address actually owned the cryptocurrency that it tried to send,
+* Verify that the sender’s address actually owned the cryptocurrency that it tried to send,
 and
-```
-```
-Determine if the transaction follows other network requirements.
-```
+
+* Determine if the transaction follows other network requirements.
+
 The wallet app that owns the receiving address of your friend will show the transaction as
 unconfirmed.
 
