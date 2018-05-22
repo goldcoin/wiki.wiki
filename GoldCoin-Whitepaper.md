@@ -318,22 +318,21 @@ out a reward to the mining wallets that solve the latest block’s cryptography 
 before their peers do. To ensure that the cryptocurrency retains its worth instead of being
 devalued by inflation, the software varies key settings like:
 
-**>** The amount of the cryptocurrency that miners receive as a reward,
+* The amount of the cryptocurrency that miners receive as a reward,
 
-**>** The difficulty of the cryptocurrency problem, and
+* The difficulty of the cryptocurrency problem, and
 
-
-**>** The confirmation speed or amount of time needed to solve each problem and confirm a
+* The confirmation speed or amount of time needed to solve each problem and confirm a
 transaction.
 
 Along with other settings, these simple tweaks mean that:
 
-**>** Only a certain amount of coins will ever get generated, limiting inflation,
+* Only a certain amount of coins will ever get generated, limiting inflation,
 
-**>** Forging the blockchain record to give yourself a lot of cash requires more effort and
+* Forging the blockchain record to give yourself a lot of cash requires more effort and
 computer power than it's worth, and
 
-**>** People keep mining to sustain the record and process user transactions because they
+* People keep mining to sustain the record and process user transactions because they
 know that they stand to make profits in newly generated cryptocurrency coins.
 
 > Each time a transaction is confirmed, it's referred to as having been "mined."
