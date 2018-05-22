@@ -1087,12 +1087,8 @@ than ever.
 Today, users want to be in charge. In the wake of massive public battles over [net neutrality](https://en.wikipedia.org/wiki/Net_neutrality) and [controversial laws like SOPA](https://en.wikipedia.org/wiki/Stop_Online_Piracy_Act), people are tired of having to trust multinational conglomerates and for-profit entities with their economic fates.
 
 ```
-"Distributed, decentralized systems have an inherent power that literally
-obsoletes centralized systems. This is obvious even to the most casual observer.
-We have known this for decades. It was not until the arrival of the blockchain,
-however, that we had a tool capable of melding "decentralized" and
-"distributed" into a single unit within which no central authority whatsoever was
-necessary." ~ John McAfee
+"Distributed, decentralized systems have an inherent power that literally obsoletes centralized systems. This is obvious even to the most casual observer. We have known this for decades. It was not until the arrival of the blockchain,
+however, that we had a tool capable of melding "decentralized" and "distributed" into a single unit within which no central authority whatsoever was necessary." ~ John McAfee
 ```
 
 ## Putting It All Into Context
