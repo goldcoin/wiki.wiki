@@ -558,13 +558,13 @@ cryptocurrencies evolved, so did the need for novel technological solutions to u
 issues. Big challenges for cryptocurrencies like Bitcoin include the fact that:
 
 
-> Transactions take longer than they should, so investors find it harder to sustain profitable
+* Transactions take longer than they should, so investors find it harder to sustain profitable
 portfolios as currency prices change,
 
-> Relatively weak algorithms expose the system to theft by allowing an attacker to double-
+* Relatively weak algorithms expose the system to theft by allowing an attacker to double-
 spend funds on a single address, and
 
-> Limited block capacities make it hard for some cryptocurrencies to scale up and meet
+* Limited block capacities make it hard for some cryptocurrencies to scale up and meet
 demand as more users try to place transactions.
 
 ### Breaking Bad: Throttling the Blockchain
