@@ -289,7 +289,7 @@ undoubtedly take part in determining how things develop. Regardless where one st
 whether these roles will help or hinder, the idea of private blockchains clearly introduces a major
 vulnerability that could exacerbate regulatory impacts for better or worse.^12
 
-**_The heart of any cryptocurrency can be found in the spirit of its community._**
+> **_"The heart of any cryptocurrency can be found in the spirit of its community."_**
 
 Good intentions aside, private blockchains carry the threat of conflicts of interest. By isolating
 the ledger from the community, they sacrifice critical public oversight.
