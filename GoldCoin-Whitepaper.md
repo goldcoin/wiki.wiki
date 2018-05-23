@@ -988,7 +988,9 @@ The risks of 51 percent attacks have long been recognized. Since 2013, GoldCoin'
 
 **Law 3:** If a miner or other node submits a block to the network that does not meet Law 1 or 2, then the receiving node will ban the sending node for a period of time.
 
-How do these rules help? Block timestamps have to be extremely close to the network time and adhere to the six-block per ten-minute maximum to be counted as part of the valid chain by the network, so it's far more difficult for someone to hide a secret solution and submit it to the network later. Since individual wallets can only propagate their solutions so far, those who want to control the network have to work much harder to spread their results and gain a false consensus.
+How do these rules help? Block timestamps have to be extremely close to the network time and adhere to the six-block per ten-minute maximum to be counted as part of the valid chain by the network, so it's far more difficult for someone to hide a secret solution and submit it to the network later.
+
+Since individual wallets can only propagate their solutions so far, those who want to control the network have to work much harder to spread their results and gain a false consensus.
 
 [GoldCoin's 51% percent defense](https://www.goldcoin.org/documents/GoldCoin_0.7_51percent_defense_october_11_2013.pdf) works in conjunction with the Golden River algorithm to reduce the profitability of multipools. It also minimizes the network influence wielded by large miners or bad actors who have significant hash power when they leave. Difficulty climbs slowly when someone tries to launch a large-scale assault as the 51% defense limits mining profitability. After the attack has ended, the difficulty drops back to normal.
 
