@@ -976,19 +976,11 @@ blocks after that.
 
 **If the bad actor’s hardware can keep getting way ahead, it just has to wait until the other miners publish the answer to the problem that it originally solved in secret. Then, it publicizes its answer with a longer record of subsequent answers to fool the network into thinking that it should switch to the longest solution.**
 
-This is called a 51 percent attack because someone could accomplish it by gaining control of the
-51 percent of all mining computers needed to indicate majority consensus. Because these bad
-actors would also control the record, they could then double-spend the same currency without
-anyone catching on.
+This is called a 51 percent attack because someone could accomplish it by gaining control of the 51 percent of all mining computers needed to indicate majority consensus. Because these bad actors would also control the record, they could then double-spend the same currency without anyone catching on.
 
 ### How GoldCoin Stops 51 Percent Attacks
 
-The risks of 51 percent attacks have long been recognized. Since 2013, GoldCoin's revolutionary
-51 percent defense system has relied on three laws to stop attackers from distributing their
-
-
-fraudulent blockchains around the network and fooling the system into thinking that everyone
-else agrees with them:
+The risks of 51 percent attacks have long been recognized. Since 2013, GoldCoin's revolutionary 51 percent defense system has relied on three laws to stop attackers from distributing their fraudulent blockchains around the network and fooling the system into thinking that everyone else agrees with them:
 
 **Law 1:** No one node may transmit more than six blocks every 10 minutes based on the block
 timestamps regardless where the blocks originated.
