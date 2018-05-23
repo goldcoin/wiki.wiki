@@ -947,7 +947,7 @@ unintended effects with dire consequences.
 There are multiple acceptable solutions to each block’s cryptography math problem. Blockchains
 are designed to accept only one solution and incorporate it as the building block for the
 remainder of the chain, but what happens if you and another miner publish different solutions
-at the nearly the same time?
+at nearly the same time?
 
 ![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/node_ch.png)
 
