@@ -95,23 +95,23 @@ No longer is humanity willing to be enslaved to the whims of banks and central a
 
 ## No Need for Third Parties
 
-Bitcoin, created in 2009, was the world’s first cryptocurrency. It was designed to be a decentralized cash payment system with no central authority   or   go-betweens.   In   addition,   its inflation   rate   and maximum supply were both guaranteed by a consensus mechanism. Nakamoto’s whitepaper drew a clear line in the sand because it “proposed a system for electronic transactions without relying on trust.”
+Bitcoin, created in 2009, was the world’s first cryptocurrency. It was designed to be a decentralized cash payment system with no central authority or go-betweens. In addition, its inflation rate and maximum supply were both guaranteed by a consensus mechanism. Nakamoto’s whitepaper drew a clear line in the sand because it “proposed a system for electronic transactions without relying on trust.”
 
-Unlike the fiat currencies of ages past, Bitcoin was indeed a currency of egalitarian intent. It was geared towards empowering users and using free and open-source, or FOSS, coding standards to create automated processes that would oversee transactions in a transparent, accessible, and more predictable fashion. In other words, free choice was baked into the fundamental mechanism of its trustless design. 
+Unlike the fiat currencies of ages past, Bitcoin was indeed a currency of egalitarian intent. It was geared towards empowering users and using free and open-source, or FOSS, coding standards to create automated processes that would oversee transactions in a transparent, accessible, and more predictable fashion. In other words, free choice was baked into the fundamental mechanism of its trustless design.
 
-Classical financial systems remain enslaved to the whims of those who have the greatest wealth. The fates of their investors hurtle along strapped to the tides of fickle markets. Bitcoin promised to  level  the  playing  field  by  substituting  unadulterated  mathematics  for  corruptible  human decision making.
+Classical financial systems remain enslaved to the whims of those who have the greatest wealth. The fates of their investors hurtle along strapped to the tides of fickle markets. Bitcoin promised to  level  the  playing  field  by  substituting unadulterated mathematics for corruptible human decision making.
 
 ## GoldCoin: Improving on Good Ideas
 
-While  its  invention  was historic,  Bitcoin  had  one weakness.  Over  time,  the project  drifted  away  from  its roots,  suffered  from  the  proliferation  of manipulatory  investments  by  traditional  financial  institutions,  and  found itself compromised; its original protocol contaminated and weakened. 
+While its invention was historic, Bitcoin had one weakness. Over time, the project drifted away from its roots, suffered from the proliferation of manipulatory investments by traditional financial institutions, and found itself compromised; its original protocol contaminated and weakened.
 
-Bitcoin  failed  to  keep  pace  with  usage and  adoption  as  its  new  corporate handlers throttled the blockchain and publicly ridiculed the vision of its creator. They insisted that Bitcoin become a settlement layer and that separate external networks be created to handle everyday transactions. 
+Bitcoin failed to keep pace with usage and adoption as its new corporate handlers throttled the blockchain and publicly ridiculed the vision of its creator. They insisted that Bitcoin become a settlement layer and that separate external networks be created to handle everyday transactions. 
 
-GoldCoin  rejects  the  distortions  and  deviations  that  have  caused  endless  rifts  in  the crypto community. By building on the ideals that Satoshi Nakamoto originally promoted and improving them as per our core philosophy, GoldCoin has built the world’s most secure payment system.
+GoldCoin rejects the distortions and deviations that have caused endless rifts in the crypto community. By building on the ideals that Satoshi Nakamoto originally promoted and improving them as per our core philosophy, GoldCoin has built the world’s most secure payment system.
 
 ## GoldCoin's Unique Vision
 
-Those who want to change the world should be granted the freedom of choice to do so. Although every human must decid for themselves how to enact such changes, granting them access to novel tools gives them better options to pick from.
+Those who want to change the world should be granted the freedom of choice to do so. Although every human must decide for themselves how to enact such changes, granting them access to novel tools gives them better options to pick from.
 
 GoldCoin is about empowering freedom of choice for those whom society traditionally relegated to the role of the  voiceless. Many projects pursue similar goals through methods like charity, STEM education funding, political action  and job creation. GoldCoin recognizes that in contemporary society, all of these processes remain trapped by an economic system that doesn’t give them the asset management power they need. 
 
@@ -196,17 +196,11 @@ of 26 to 35 random-looking numbers and letters, such as:
 
 ![](https://github.com/goldcoin/wiki/blob/master/images/goldcoinqr.png)
 
-This is a GoldCoin(GLD) address and the QR code that goes
-with it. If someone wants to send you money using GoldCoin,
-all they need is your QR code or address.
+This is a GoldCoin (GLD) address and the QR code that goes with it. If someone wants to send you money using GoldCoin, all they need is your QR code or address.
 
 ### Creating Transaction Messages
 
-What happens when someone tries to send cryptocurrency from one wallet to another? Suppose
-you want to send your friend a payment. First, you’ll ask your friend for their address. Then, you’ll
-go to your wallet app and enter their address along with the amount that you want to send. After
-pressing send, your wallet app will create a message about the transaction that includes three
-important details^7 :
+What happens when someone tries to send cryptocurrency from one wallet to another? Suppose you want to send your friend a payment. First, you’ll ask your friend for their address. Then, you’ll go to your wallet app and enter their address along with the amount that you want to send. After pressing send, your wallet app will create a message about the transaction that includes three important details^7 :
 
 ![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/transaction_messages.png)
 
@@ -218,8 +212,7 @@ important details^7 :
 
 ### Broadcasting Transaction Messages
 
-After your wallet has created a message about the transfer, the wallet app will broadcast the
-information to the other wallet apps on the network.
+After your wallet has created a message about the transfer, the wallet app will broadcast the information to the other wallet apps on the network.
 
 ![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/your_wallet.png)
 
@@ -248,48 +241,28 @@ meets all of the rules that the network requires.
 
 ![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/solved_block.png)
 
-Each wallet app easily checks the work and confirms that everything matches up. Then, the
-transaction gets added to the blockchain in a new block. All wallets will then show that this
-transaction has one confirmation. Once all of the wallets receive this new block, they are all in
-agreement that the transaction was sent and confirmed. From there, the process repeats with
-new transactions, ensuring a continuous, unbroken record that stretches back all the way to the
-beginning of the currency’s lifetime.
+Each wallet app easily checks the work and confirms that everything matches up. Then, the transaction gets added to the blockchain in a new block. All wallets will then show that this transaction has one confirmation. Once all of the wallets receive this new block, they are all in agreement that the transaction was sent and confirmed. From there, the process repeats with new transactions, ensuring a continuous, unbroken record that stretches back all the way to the beginning of the currency’s lifetime.
 
 ### No Private Blockchains: Keeping the Record Accessible
 
-Some cryptocurrency organizations dilute their currency’s independence by implementing
-private blockchain technologies. Although many of these groups would claim that their actions
-serve the greater good by keeping the ledger in the hands of a trusted authority, such activities
-raise two glaring problems:
+Some cryptocurrency organizations dilute their currency’s independence by implementing private blockchain technologies. Although many of these groups would claim that their actions serve the greater good by keeping the ledger in the hands of a trusted authority, such activities raise two glaring problems:
 
 
-1. Depending on so-called trusted authorities flies directly in the face of Nakamoto’s reason
-    for creating Bitcoin.
+1. Depending on so-called trusted authorities flies directly in the face of Nakamoto’s reason for creating Bitcoin.
+
 2. It’s impossible to know whether a third-party is trustworthy.
 
 _**These aren’t the only problems with private blockchains. When one party controls the ledger, all network participants are at the mercy of that party.**_
 
-If a government official or legislator suddenly decides that it’s politically expedient to prohibit
-the general use of cryptocurrency so that they can acquire a massive market share before
-profiting from currency speculation, all they have to do is target the central “trusted” authority
-that houses the ledger. If this seems like science fiction, one only needs to look at existing civil
-enforcement lawsuits brought by U.S. authorities against cryptocurrency companies.^8
+If a government official or legislator suddenly decides that it’s politically expedient to prohibit the general use of cryptocurrency so that they can acquire a massive market share before profiting from currency speculation, all they have to do is target the central “trusted” authority that houses the ledger. If this seems like science fiction, one only needs to look at existing civil enforcement lawsuits brought by U.S. authorities against cryptocurrency companies.^8
 
-True, most people would agree that government intervention is great when it prevents fraudsters
-and con artists from scamming unwitting users. Unfortunately, most governments eschew the
-laissez-faire attitudes that might help many currency markets thrive.^91011 Not all regulations help,
-and as many corrupt governments have shown, central authorities with too much power can’t
-always be trusted to implement laws fairly or justly.
+True, most people would agree that government intervention is great when it prevents fraudsters and con artists from scamming unwitting users. Unfortunately, most governments eschew the laissez-faire attitudes that might help many currency markets thrive.^91011 Not all regulations help, and as many corrupt governments have shown, central authorities with too much power can’t always be trusted to implement laws fairly or justly.
 
-As cryptocurrency continues transforming the workings of monetary systems, governments will
-undoubtedly take part in determining how things develop. Regardless where one stands on
-whether these roles will help or hinder, the idea of private blockchains clearly introduces a major
-vulnerability that could exacerbate regulatory impacts for better or worse.^12
+As cryptocurrency continues transforming the workings of monetary systems, governments will undoubtedly take part in determining how things develop. Regardless where one stands on whether these roles will help or hinder, the idea of private blockchains clearly introduces a major vulnerability that could exacerbate regulatory impacts for better or worse.^12
 
 > **_"The heart of any cryptocurrency can be found in the spirit of its community."_**
 
-Good intentions aside, private blockchains carry the threat of conflicts of interest. By isolating
-the ledger from the community, they sacrifice critical public oversight.
+Good intentions aside, private blockchains carry the threat of conflicts of interest. By isolating the ledger from the community, they sacrifice critical public oversight.
 
 (^8) https://bgr.com/2018/01/19/bitcoin-fraud-ponzi-scheme-us-government-investigation/
 
@@ -304,12 +277,7 @@ the ledger from the community, they sacrifice critical public oversight.
 
 ## GoldCoin Mining: Digging Deeper Into the Concept
 
-Mining is what keeps cryptocurrency going. Whereas a bank makes money by charging its clients
-interest, overdraft fees and a host of other burdensome assessments, cryptocurrency gives
-miners an economic incentive to maintain the accuracy of the public record: The software pays
-out a reward to the mining wallets that solve the latest block’s cryptography math problems
-before their peers do. To ensure that the cryptocurrency retains its worth instead of being
-devalued by inflation, the software varies key settings like:
+Mining is what keeps cryptocurrency going. Whereas a bank makes money by charging its clients interest, overdraft fees and a host of other burdensome assessments, cryptocurrency gives miners an economic incentive to maintain the accuracy of the public record: The software pays out a reward to the mining wallets that solve the latest block’s cryptography math problems before their peers do. To ensure that the cryptocurrency retains its worth instead of being devalued by inflation, the software varies key settings like:
 
 * The amount of the cryptocurrency that miners receive as a reward,
 
@@ -322,11 +290,9 @@ Along with other settings, these simple tweaks mean that:
 
 * Only a certain amount of coins will ever get generated, limiting inflation,
 
-* Forging the blockchain record to give yourself a lot of cash requires more effort and
-computer power than it's worth, and
+* Forging the blockchain record to give yourself a lot of cash requires more effort and computer power than it's worth, and
 
-* People keep mining to sustain the record and process user transactions because they
-know that they stand to make profits in newly generated cryptocurrency coins.
+* People keep mining to sustain the record and process user transactions because they know that they stand to make profits in newly generated cryptocurrency coins.
 
 > Each time a transaction is confirmed, it's referred to as having been "mined."
 > Every cryptocurrency coin has a preset target interval for a block to be
@@ -334,11 +300,9 @@ know that they stand to make profits in newly generated cryptocurrency coins.
 
 ### Block Retargets and Rewards
 
-To achieve stability and low latency, the GoldCoin network tries to produce one block every two
-minutes. In order to maintain consistent block intervals, the difficulty must adapt, or retarget.^13
+To achieve stability and low latency, the GoldCoin network tries to produce one block every two minutes. In order to maintain consistent block intervals, the difficulty must adapt, or retarget.^13
 
-Since the introduction of Golden River, these retargets occur with each block. Below is a list of
-historical retarget times and block times, as well as historical block reward information.^14
+Since the introduction of Golden River, these retargets occur with each block. Below is a list of historical retarget times and block times, as well as historical block reward information.^14
 
 **Block Targets:**
 
@@ -385,9 +349,7 @@ thereafter.
 
 ### Inflation Rate and Comparisons
 
-GoldCoin’s inflation rate ensures that the market will not become saturated with newly mined
-coins and that coin distribution will be balanced across future generations. More than 80 percent
-of all bitcoins have been mined, while only 50 percent of all goldcoins have been mined.^15
+GoldCoin’s inflation rate ensures that the market will not become saturated with newly mined coins and that coin distribution will be balanced across future generations. More than 80 percent of all bitcoins have been mined, while only 50 percent of all goldcoins have been mined.^15
 
 **GoldCoin's inflation rate is slow and consistent as compared to others:**
 
@@ -397,35 +359,19 @@ of all bitcoins have been mined, while only 50 percent of all goldcoins have bee
 
 ## GoldCoin Represents the Evolution of Money
 
-Cryptocurrency may strike you as being something totally novel and innovative. Like any great
-idea, however, it's got roots in eons of development. Money has most likely been evolving since
-prehistory, and cryptocurrency is just the latest, most logical response to its many ills.
+Cryptocurrency may strike you as being something totally novel and innovative. Like any great idea, however, it's got roots in eons of development. Money has most likely been evolving since prehistory, and cryptocurrency is just the latest, most logical response to its many ills.
 
 ### Barter Origins: Back to Basics
 
-Most economists agree that the predecessors of today’s monetary systems were barter, or
-trading, arrangements.^1617 If your cave-dwelling ancestor spent all day gathering fruits while their
-friend was collecting perfectly rounded stones for ax heads, your ancestor could trade what they
-had according to an agreement with their friend.
+Most economists agree that the predecessors of today’s monetary systems were barter, or trading, arrangements.^1617 If your cave-dwelling ancestor spent all day gathering fruits while their friend was collecting perfectly rounded stones for ax heads, your ancestor could trade what they had according to an agreement with their friend.
 
-As the seasons turned, these ancient hominids got smarter and probably grew tired of carrying
-around fruits and rocks. Some forgotten paleolithic economic genius wondered, “Why don't we
-just [use seashells or beads](https://en.wikipedia.org/wiki/Shell_money) to represent an agreed value that anyone can use to exchange for
-material goods?” The first money was born, and eventually, people pushed the concept even
-further by switching to precious metals and paper money.
+As the seasons turned, these ancient hominids got smarter and probably grew tired of carrying around fruits and rocks. Some forgotten paleolithic economic genius wondered, “Why don't we just [use seashells or beads](https://en.wikipedia.org/wiki/Shell_money) to represent an agreed value that anyone can use to exchange for material goods?” The first money was born, and eventually, people pushed the concept even further by switching to precious metals and paper money.
 
 ### Problems Along the Way
 
-Unfortunately, not everything was smooth sailing. Even as people invented banks to help their
-fellow humans keep their money secure, they also came up with things like predatory lending
-and the discriminatory banking practices that continue to marginalize minority and low-income
-populations to this day.^1819
+Unfortunately, not everything was smooth sailing. Even as people invented banks to help their fellow humans keep their money secure, they also came up with things like predatory lending and the discriminatory banking practices that continue to marginalize minority and low-income populations to this day.^1819
 
-Government leaders didn't always make it easier for financial systems to thrive either. For
-instance, in 1933, U.S. President Franklin D. Roosevelt [took the nation off the gold standard](https://en.wikipedia.org/wiki/Executive_Order_6102) that previously let anyone exchange their U.S. dollars (USD) for gold at the Federal Reserve.^20 This action, which followed in the footsteps of similar legislation in Great Britain, was intended
-to make it easier for the government to artificially inflate the money supply and help the country
-recover from the Great Depression. It also prohibited private citizens from “hoarding” gold
-certificates, coins or bullion.
+Government leaders didn't always make it easier for financial systems to thrive either. For instance, in 1933, U.S. President Franklin D. Roosevelt [took the nation off the gold standard](https://en.wikipedia.org/wiki/Executive_Order_6102) that previously let anyone exchange their U.S. dollars (USD) for gold at the Federal Reserve.^20 This action, which followed in the footsteps of similar legislation in Great Britain, was intended to make it easier for the government to artificially inflate the money supply and help the country recover from the Great Depression. It also prohibited private citizens from “hoarding” gold certificates, coins or bullion.
 
 The year 1971 saw U.S. President Richard Nixon put the final nail in the gold standard's coffin.With the total elimination of the gold standard, the government gained the power to print money regardless of the reserves it actually held in the vaults at Fort Knox. The USD became a genuine fiat currency, and those who already had wealth gained even more power to decide what money could buy according to their whims.
 
