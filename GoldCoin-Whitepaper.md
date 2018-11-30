@@ -487,7 +487,7 @@ design._**
 
 ## GoldCoin vs. Other Cryptocurrencies
 
-![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/feature_ch.png)
+![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/feature_ch1.png)
 
 Although cryptocurrencies like Bitcoin were widely hailed for their innovative nature, many fell
 prey to problems over time. As the ways people used wallets, mining computers and
