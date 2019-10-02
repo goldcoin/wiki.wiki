@@ -196,7 +196,7 @@ of 26 to 35 random-looking numbers and letters, such as:
 
 ![](https://github.com/goldcoin/wiki/blob/master/images/goldcoinqr.png)
 
-This is a GoldCoin (GLD) address and the QR code that goes with it. If someone wants to send you money using GoldCoin, all they need is your QR code or address.
+This is a GoldCoin (GLC) address and the QR code that goes with it. If someone wants to send you money using GoldCoin, all they need is your QR code or address.
 
 ### Creating Transaction Messages
 
@@ -322,17 +322,17 @@ Difficulty retargets each block thereafter
 
 **Block Rewards:**
 
-Blocks 1 – 200 = 10,000 GLD
+Blocks 1 – 200 = 10,000 GLC
 
-Blocks 201 – 2,200 = 1,000 GLD
+Blocks 201 – 2,200 = 1,000 GLC
 
-Blocks 2,201 – 44,999 = 500 GLD
+Blocks 2,201 – 44,999 = 500 GLC
 
 (The values below are post-fork in development/dispute values)
 
-Block 45,000 reward drops to 45 GLD
+Block 45,000 reward drops to 45 GLC
 
-Block 372,000 reward drops to 4 GLD
+Block 372,000 reward drops to 4 GLC
 
 **The reward is then reduced each year using the following formula:**
 
@@ -1014,7 +1014,7 @@ interact with the blockchain on a daily basis without even knowing it.
 ### How Do I Get Started With GoldCoin?
 
 The GoldCoin wallet application makes it simple to set up an account. From there, you can
-purchase goldcoins using exchanges like [Cryptopia](https://www.cryptopia.co.nz/), [Bittrex](https://bittrex.com/) and [TradeSatoshi](https://tradesatoshi.com/Exchange?market=GLD_BTC). Tools like [Coinmarketcap](https://coinmarketcap.com/) facilitate in-depth performance tracking.
+purchase goldcoins using exchanges like [Cryptopia](https://www.cryptopia.co.nz/), [Bittrex](https://bittrex.com/) and [TradeSatoshi](https://tradesatoshi.com/Exchange?market=GLC_BTC). Tools like [Coinmarketcap](https://coinmarketcap.com/) facilitate in-depth performance tracking.
 
 ### Is It Too Late? When Is a Good Time to Buy?
 
