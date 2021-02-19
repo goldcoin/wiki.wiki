@@ -669,9 +669,9 @@ forces on their own.^30
 
 ### Increased Network Capacity
 
-GoldCoin's faster confirmation times also improve network capacity. Since its 2 MB blocks are
+GoldCoin's faster confirmation times also improve network capacity. Since its 32 MB blocks are
 twice as large as Bitcoin's 1 MB size and the system's two-minute confirmations are five times
-faster than the ten-minute time in Bitcoin, the GoldCoin network already has 10X greater network
+faster than the ten-minute time in Bitcoin, the GoldCoin network already has 160X greater network
 capacity.
 
 (^30) https://bitcointalk.org/index.php?topic=532.msg6306#msg6306
