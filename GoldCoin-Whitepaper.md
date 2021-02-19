@@ -1011,19 +1011,6 @@ Whether you remember the old days of banking or can't imagine a world without th
 it's easy to guess where these technologies are going. As innovation spreads, you may soon
 interact with the blockchain on a daily basis without even knowing it.
 
-### How Do I Get Started With GoldCoin?
-
-The GoldCoin wallet application makes it simple to set up an account. From there, you can
-purchase goldcoins using exchanges like [Cryptopia](https://www.cryptopia.co.nz/), [Bittrex](https://bittrex.com/) and [TradeSatoshi](https://tradesatoshi.com/Exchange?market=GLC_BTC). Tools like [Coinmarketcap](https://coinmarketcap.com/) facilitate in-depth performance tracking.
-
-### Is It Too Late? When Is a Good Time to Buy?
-
-The valuations of Bitcoin and other crypto assets are significantly higher today than they were
-when they first hit the scene. It's important to remember, however, that cryptocurrency is
-definitively still in its early stages. By using [dollar cost averaging](https://www.investopedia.com/terms/d/dollarcostaveraging.asp) strategies where you purchase
-small amounts of cryptocurrency at regular intervals over time, you can avoid the risks of market
-fluctuations.
-
 ![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/footer.png)
 
 **GOLDCOIN WHITEPAPER, MAY 2018**
