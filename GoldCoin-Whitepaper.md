@@ -78,8 +78,7 @@ This white paper does not constitute investment or legal advice. By downloading 
 
 ## Abstract
 
-Improving on extant peer-to-peer electronic currencies would heighten their viability as value stores  for  users  and investors  with  diverse motivations.  By  building  on  the  proven  concepts demonstrated  in  systems  such  as Bitcoin,  the  GoldCoin  team  proposes  a  cryptocurrency  that addresses critical vulnerabilities, including 51 percent attacks, scaling bottlenecks, transaction fees   and   ASIC   attacks.   By   using   difficulty   algorithms,   block   enhancements,   and   other programmatic  tools  to maintain more  stable  network  trends  and  block generation  events,  this network  tries  to  compensate  for  inflationary  tendencies  and  malicious  intervention by  bad actors. By steering the software implementation forward in the spirit of the philosophies first put 
-forth  by  Satoshi  Nakamoto,  GoldCoin  sets  out  to  become  an  invaluable  tool  for  self-guided wealth redistribution in the developing world and wealthier nations alike.
+Improving on extant peer-to-peer electronic currencies would heighten their viability as value stores for users and investors with diverse motivations.  By  building  on  the  proven  concepts demonstrated in systems such as Bitcoin, the GoldCoin team  proposes a cryptocurrency that addresses critical vulnerabilities, including 51 percent attacks, scaling bottlenecks, transaction fees and ASIC attacks. By using difficulty algorithms, block enhancements, and other programmatic tools to maintain more stable network trends and block generation events, this network tries to compensate for inflationary tendencies and malicious intervention by bad actors. By steering the software implementation forward in the spirit of the philosophies first put forth  by  Satoshi  Nakamoto, GoldCoin sets out to become an invaluable tool for self-guided wealth redistribution in the developing world and wealthier nations alike.
 
 # Staying True to the Original Vision 
 
@@ -113,9 +112,9 @@ GoldCoin rejects the distortions and deviations that have caused endless rifts i
 
 Those who want to change the world should be granted the freedom of choice to do so. Although every human must decide for themselves how to enact such changes, granting them access to novel tools gives them better options to pick from.
 
-GoldCoin is about empowering freedom of choice for those whom society traditionally relegated to the role of the  voiceless. Many projects pursue similar goals through methods like charity, STEM education funding, political action  and job creation. GoldCoin recognizes that in contemporary society, all of these processes remain trapped by an economic system that doesn’t give them the asset management power they need. 
+GoldCoin is about empowering freedom of choice for those whom society traditionally relegated to the role of the voiceless. Many projects pursue similar goals through methods like charity, STEM education funding, political action  and job creation. GoldCoin recognizes that in contemporary society, all of these processes remain trapped by an economic system that doesn’t give them the asset management power they need. 
 
-GoldCoin offers access to cryptocurrency tools that promote the cultivation of personal wealth and the concepts that gave rise  to Bitcoin. By learning from  the digital money mistakes of the past and millennia of economic experimentation, this crypto asset works to give people control 
+By learning from  the digital money mistakes of the past and millennia of economic experimentation, this crypto asset works to give people control 
 over their own wealth.
 
 > _**GoldCoin is hard money - a super secure value store and cash payment system for the new digital world**_
