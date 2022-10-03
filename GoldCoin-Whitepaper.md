@@ -2,7 +2,9 @@
 
 ![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/cover_sb-min.jpg)
 
-GoldCoin is an open-source electronic cash system built and maintained by a team of dedicated volunteers who firmly believe in bringing economic freedom to the world. Thanks to these principles and a focus on game-changing usability features, like two-minute confirmation speeds, 32 MB blocks, and instant transactions, GoldCoin is fundamentally changing how cryptocurrencies and economies operate.
+Goldcoin™ is the first Digital Gold. A super secure value store and cash payment system. Fully decentralized and distributed. Fast and Free. It's the Money for a New Generation.
+
+With its two-minute block times, 32 MB blocks, free and instant transactions, GoldCoin has the power to take a leading edge in the financial industry.
 
 # Table of Contents
 
