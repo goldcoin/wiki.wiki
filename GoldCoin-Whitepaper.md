@@ -112,10 +112,7 @@ GoldCoin rejects the distortions and deviations that have caused endless rifts i
 
 Those who want to change the world should be granted the freedom of choice to do so. Although every human must decide for themselves how to enact such changes, granting them access to novel tools gives them better options to pick from.
 
-GoldCoin is about empowering freedom of choice for those whom society traditionally relegated to the role of the voiceless. Many projects pursue similar goals through methods like charity, STEM education funding, political action  and job creation. GoldCoin recognizes that in contemporary society, all of these processes remain trapped by an economic system that doesn’t give them the asset management power they need. 
-
-By learning from  the digital money mistakes of the past and millennia of economic experimentation, this crypto asset works to give people control 
-over their own wealth.
+GoldCoin is about empowering freedom of choice for those whom society traditionally relegated to the role of the voiceless. Many projects pursue similar goals through methods like charity, STEM education funding, political action  and job creation. GoldCoin recognizes that in contemporary society, all of these processes remain trapped by an economic system that doesn’t give them the asset management power they need.
 
 > _**GoldCoin is hard money - a super secure value store and cash payment system for the new digital world**_
 
