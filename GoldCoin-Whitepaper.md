@@ -2,7 +2,7 @@
 
 ![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/cover_sb-min.jpg)
 
-**Goldcoin is the first Digital Gold. A super secure value store and cash payment system. Fully decentralized and distributed. Fast and Free. It's the Money for a New Generation.**
+**Goldcoin (GLC) is the first Digital Gold. A super secure value store and cash payment system. Fully decentralized and distributed. Fast and Free. It's the Money for a New Generation.**
 
 # Table of Contents
 
