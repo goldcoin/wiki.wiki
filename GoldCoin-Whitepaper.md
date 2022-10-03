@@ -2,7 +2,9 @@
 
 ![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/cover_sb-min.jpg)
 
-Goldcoin (GLC) is the first Digital Gold. A super secure value store and cash payment system. Fully decentralized and distributed. Fast and Free. It's the Money for a New Generation. With its 2-minute block times, 32 MB blocks, 1,120 Txs, free and instant transactions, Goldcoin is arguably the greatest form of money ever created.
+**Goldcoin** is the first Digital Gold. A super secure value store and cash payment system. Fully decentralized and distributed. Fast and Free. It's the Money for a New Generation.
+
+With its 2-minute block times, 32 MB blocks, 1,120 Tx/s, along with free and instant transactions, Goldcoin is arguably _the greatest form of money ever created_.
 
 # Table of Contents
 
