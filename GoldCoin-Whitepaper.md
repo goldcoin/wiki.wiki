@@ -2,9 +2,7 @@
 
 ![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/cover_sb-min.jpg)
 
-**Goldcoin** is the first Digital Gold. A super secure value store and cash payment system. Fully decentralized and distributed. Fast and Free. It's the Money for a New Generation.
-
-With its 2-minute block times, 32 MB blocks, 1,120 Tx/s, along with free and instant transactions, Goldcoin truly is "the Gold Standard of Digital Currency".
+**Goldcoin is the first Digital Gold. A super secure value store and cash payment system. Fully decentralized and distributed. Fast and Free. It's the Money for a New Generation.**
 
 # Table of Contents
 
