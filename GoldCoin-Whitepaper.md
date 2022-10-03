@@ -82,7 +82,7 @@ Improving on extant peer-to-peer electronic currencies would heighten their viab
 
 # Staying True to the Original Vision 
 
-**GoldCoin** is a pure open-source proof-of-work (PoW) cryptocurrency based on the original Bitcoin protocol and first released on the bitcointalk.org public forum on May 15th, 2013, making it one of the earliest cryptocurrencies to come into existence. 
+**GoldCoin** is a pure open-source proof-of-work (PoW) cryptocurrency based on the original Bitcoin protocol and first released on the bitcointalk.org public forum on May 14th, 2013, making it one of the earliest cryptocurrencies to come into existence. 
 
 What sets GoldCoin apart is the fact that its development intimately follows the ideals propounded by  Satoshi Nakamoto, the anonymous creator of Bitcoin,  who  strongly  advocated for on-chain-scaling. On-chain scaling ensures that “the security of the network increases as the size of the network and the amount of value that needs to be protected grows."
 
