@@ -86,7 +86,7 @@ Improving on extant peer-to-peer electronic currencies would heighten their viab
 
 What sets GoldCoin apart is the fact that its development intimately follows the ideals propounded by  Satoshi Nakamoto, the anonymous creator of Bitcoin,  who  strongly  advocated for on-chain-scaling. On-chain scaling ensures that “the security of the network increases as the size of the network and the amount of value that needs to be protected grows."
 
-The Goldcoin network processes 1,120 Tx/s per second, and provides both instant transactions and free transactions.
+The Goldcoin network processes 1,120 Tx/s per second, and provides both instant and free transactions.
 
 Nakamoto used the word “gold” multiple times in his [original whitepaper](https://bitcoin.org/bitcoin.pdf) to describe the inner workings of his historic protocol. Gold is also a term that means value to every English speaking person on earth. 
 
