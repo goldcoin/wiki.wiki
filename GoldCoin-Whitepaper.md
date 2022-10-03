@@ -2,7 +2,7 @@
 
 ![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/cover_sb-min.jpg)
 
-GoldCoin is a peer-to-peer cryptocurrency that finally delivers on the promises of decentralization. It’s completely built and maintained by a team of dedicated volunteers who firmly believe in bringing economic freedom to the world. Thanks to these principles and a focus on game-changing usability features, like two-minute confirmation speeds and instant 0-Conf transactions, GoldCoin is fundamentally changing how cryptocurrencies and economies operate.
+GoldCoin is an open-source electronic cash system built and maintained by a team of dedicated volunteers who firmly believe in bringing economic freedom to the world. Thanks to these principles and a focus on game-changing usability features, like two-minute confirmation speeds, 32 MB blocks, and instant transactions, GoldCoin is fundamentally changing how cryptocurrencies and economies operate.
 
 # Table of Contents
 
