@@ -4,9 +4,7 @@
 
 Goldcoin (GLC) is the first Digital Gold. A super secure value store and cash payment system. Fully decentralized and distributed. Fast and Free. It's the Money for a New Generation.
 
-With its two-minute block times, 32 MB blocks, free and fast transactions, GoldCoin will eventually take a leading edge in the financial industry.
-
-Nakamoto used the word Gold multiple times in his whitepaper to describe the inner workings of his original protocol. We've preserved it, improved it, and made it stronger and faster. Goldcoin (GLC) represents economic freedom to 8 billion people Worldwide.
+With its two-minute block times, 32 MB blocks, free and fast transactions, Goldcoin represents economic freedom to 8 billion people Worldwide.
 
 # Table of Contents
 
