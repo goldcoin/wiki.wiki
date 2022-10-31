@@ -1,4 +1,4 @@
-_Note: This introductory paper was first published in 2017 and will undergo a complete rewrite in 2023. Goldcoin, like many community-driven, open-source software projects, has evolved since this paper's publication._
+_Note: This introductory paper was first published in 2017 and will undergo a complete rewrite in 2023. Goldcoin, like many community-driven, open-source software projects, has continued to evolve since this paper's publication._
 
 _While several years old, we maintain this paper because it continues to serve as a useful resource for understanding Goldcoin's roots and its overarching vision. To learn about the latest developments of Goldcoin, which protocol changes have been made, for now we recommend [tracking our Github](https://github.com/goldcoin/goldcoin)._
 
