@@ -1,3 +1,7 @@
+_Note: This introductory paper was first published in 2017 and will undergo a complete rewrite in 2023. Goldcoin, like many community-driven, open-source software projects, has evolved since this paper's publication._
+
+_While several years old, we maintain this paper because it continues to serve as a useful resource for understanding Goldcoin's roots and its overarching vision. To learn about the latest developments of Goldcoin, which protocol changes have been made, for now we recommend [tracking our Github](https://github.com/goldcoin/goldcoin)._
+
 # The Gold Standard of Digital Currency
 
 ![](https://raw.githubusercontent.com/goldcoin/wiki/master/images/cover_sb-min.jpg)
@@ -20,7 +24,7 @@
   * [2.6 The Cryptocurrency Wallet App is the Account](#the-cryptocurrency-wallet-app-is-the-account)
   * [2.7 Creating Transaction Messages](#creating-transaction-messages)
   * [2.8 Broadcasting Transaction Messages](#broadcasting-transaction-messages)
-  * [2.9 No Private Blockchains: Keeping the Record Accesible](#no-private-blockchains-keeping-the-record-accesible)
+  * [2.9 No Private Blockchains: Keeping the Record Accessible](#no-private-blockchains-keeping-the-record-accesible)
 
 * [3. GoldCoin Mining: Digging Deeper Into the Concept](#goldcoin-mining-digging-deeper-into-the-concept)
   * [3.1 Block Retargets and Rewards](#block-retargets-and-rewards)
