@@ -1,6 +1,6 @@
 ## Abstract
 
-More than 10 years ago we founded Goldcoin with the ambition of creating the perfect form of money. It is based on the original Bitcoin whitepaper with several added improvements.
+More than 10 years ago we founded Goldcoin with the ambition of creating the perfect form of money. It is based on the original [Bitcoin whitepaper](https://goldcoinproject.org/docs/bitcoin/pdf) with several added improvements.
 
 The client software is 100% open-source and available on our Github repository.
 
