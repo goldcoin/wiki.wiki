@@ -52,7 +52,8 @@ A small fee can be paid to gain miner priority in the event of heavy network tra
 
 Reward is then reduced each year using the following formula: 50 divided by (1.1 + 0.49*every year thereafter)
 
-* Total Blocks: 21,441,000‎
+* Total Subsidy Blocks: 21,441,000
+* Total Blocks: Infinite‎
 * Total SB Treasury: 1,100,000,000‎
 * Total Coins: 1,172,245,700
 
