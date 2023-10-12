@@ -8,7 +8,7 @@ Goldcoin has approximately 160X the network capacity of BTC with free and instan
 
 ## History
 
-Goldcoin was launched on May 14th, 2013 on the bitcointalk.org forum. The creator is anonymous.
+Goldcoin was launched on May 14th, 2013 on the bitcointalk.org forum.
 
 It was first forked from Feathercoin and then underwent several transformations. The current is SegWit free, RBF free, and uses its own proprietary difficulty adjustment algorithm called Golden River.
 
