@@ -16,8 +16,6 @@ It was first forked from Feathercoin and then underwent several transformations.
 
 The network is protected by dual 51% defense systems that work together protecting the network from attack and harsh mining environments.
 
-We are not bound by convention and believe that experimentation is the best path forward to finding the formula of perfect money.
-
 ## Treasury
 
 The original Bitcoin protocol has no means by which to fund administration of the network. All proceeds are issued to miners who are focused on their own profitability. This causes the vast majority of pure PoW projects to ultimately fail.
