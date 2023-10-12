@@ -2,9 +2,9 @@
 
 More than 10 years ago we founded Goldcoin with the ambition of creating the perfect form of money, based on the original Bitcoin whitepaper with added improvements. The source code is 100% open-source and available on our Github repository.
 
-Since its inception, Goldcoin has been dedicated to making the best overall currency. We feature 1,120 txs per second with free and instant transactions. This was accomplished by increasing the block interval and block size, and restoring 0-Conf with the removal of RBF.
+Since its inception, Goldcoin has been dedicated to making the best overall currency. We feature 1,120 txs per second with free and instant transactions. This was accomplished by increasing the block interval and block size, and restoring 0-Conf with the removal of RBF. Goldcoin has approximately 160X the network capacity of BTC with free and instant transactions.
 
-Goldcoin has approximately 160X the network capacity of BTC with free and instant transactions. However, there was one fundamental flaw in the original whitepaper that we failed to recognize. It lacks a system for operation funding.
+However, there was one fundamental flaw in the original whitepaper that we failed to recognize. It lacks a system for operation funding.
 
 ## History
 
