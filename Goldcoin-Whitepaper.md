@@ -16,7 +16,7 @@ It was first forked from Feathercoin and then underwent several transformations.
 
 The network is protected by dual 51% defense systems that work together protecting the network from attack and harsh mining environments.
 
-We are not bound by convention and believe that experimentation is the best path forward to finding the formula of perfect money.
+We are not bound by convention and believe that experimentation is the best path forward to finding the formula of perfect money. Reinvention is often times the very key to success.
 
 ## Treasury
 
