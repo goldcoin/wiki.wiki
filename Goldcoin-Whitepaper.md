@@ -8,8 +8,6 @@ Since its inception, Goldcoin has been dedicated to utility and on-chain functio
 
 Goldcoin has approximately 160X the network capacity of BTC with free and instant transactions.
 
-However, there is one fundamental flaw in the original whitepaper that we originally failed to recognize. It lacks entirely a system for project funding.
-
 ## History
 
 Goldcoin was launched on May 14th, 2013 on the bitcointalk.org forum.
@@ -20,7 +18,9 @@ The network is protected by dual 51% defense systems that work together protecti
 
 ## Treasury
 
-The original Bitcoin protocol has no means by which to fund administration of the network. All proceeds are issued to miners who are focused on their own profitability. This causes the vast majority of pure PoW projects to ultimately fail.
+There is one fundamental flaw in the original whitepaper that we originally failed to recognize. It lacks entirely a system for project funding.
+
+The original protocol had no means by which to fund administration of the network. All proceeds were issued to miners who are focused on their own profitability. This causes the vast majority of pure PoW projects to fail.
 
 In September of 2023, a superblock containing 1,100M coins was created with a funding target of 109 years. This will be used in part to fuel the operating budget each year. Each annual budget will be voted on by the development team and shall not exceed 10 million GLC.
 
