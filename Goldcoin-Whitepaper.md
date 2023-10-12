@@ -12,7 +12,7 @@ However, there was one fundamental flaw in the original whitepaper that we faile
 
 Goldcoin was launched on May 14th, 2013 on the bitcointalk.org forum.
 
-It was first forked from Feathercoin and then underwent several transformations. The current is SegWit free, RBF free, and uses its own proprietary difficulty adjustment algorithm called Golden River.
+It was first forked from Feathercoin and then underwent several transformations. The current client software is SegWit free, RBF free, and uses its own proprietary difficulty adjustment algorithm called Golden River.
 
 The network is protected by dual 51% defense systems that work together protecting the network from attack and harsh mining environments.
 
