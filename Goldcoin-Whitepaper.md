@@ -6,7 +6,7 @@ Since its inception, Goldcoin has been dedicated to making the best overall curr
 
 Goldcoin has approximately 160X the network capacity of BTC with free and instant transactions.
 
-However, there was one fundamental flaw in the original whitepaper that we failed to recognize. It lacks a system for project funding.
+However, there is one fundamental flaw in the original whitepaper that we originally failed to recognize. It lacks a system for project funding.
 
 ## History
 
