@@ -28,6 +28,8 @@ The annual budgets will be used to build reserves, secure top talent, pay for ex
 
 ## Network
 
+Goldcoin is an L1 proof-of-work cryptocurrency that uses a Scrypt mining algorithm.
+
 The transaction capacity is 1,120 Tx/s with free and instant transactions. Confirmation target of each 32MB block is 160 seconds.
 
 A small fee can be paid to gain miner priority in the event of heavy network traffic. 0-Conf is fully supported.
