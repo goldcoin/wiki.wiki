@@ -1,6 +1,6 @@
 ## Abstract
 
-More than 10 years ago we founded Goldcoin with the ambition of creating the perfect form of money, based on the original Bitcoin whitepaper with added improvements. The source code is 100% open-source and available on our Github repository.
+More than 10 years ago we founded Goldcoin with the ambition of creating the perfect form of money. It is based on the original Bitcoin whitepaper with several added improvements. The source code is 100% open-source and available on our Github repository.
 
 Since its inception, Goldcoin has been dedicated to making the best overall currency. We feature 1,120 txs per second with free and instant transactions. This was accomplished by increasing the block interval and block size, and restoring 0-Conf with the removal of RBF.
 
