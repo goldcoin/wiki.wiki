@@ -22,7 +22,7 @@ There is one fundamental flaw in the original whitepaper that we originally fail
 
 The original protocol had no means by which to fund administration of the network. All proceeds were issued to miners who are focused on their own profitability. This causes the vast majority of pure PoW projects to fail.
 
-So, in September of 2023, a superblock containing 1,100M coins was created with a funding target of 110 years. This will be used in part to fuel the operating budget each year. Each annual budget will be voted on by the development team and _shall not exceed 10 million GLC_.
+So, in September of 2023, a [superblock](https://github.com/goldcoin/goldcoin/commit/04a946fd8ecb23e1a6f8766ff060b12ee79f4ead) containing 1,100M coins was created with a funding target of 110 years. This will be used in part to fuel the operating budget each year. Each annual budget will be voted on by the development team and _shall not exceed 10 million GLC_.
 
 The annual budgets will be used to build reserves, secure top talent, pay for exchange listings, R&D, and maintaining our network of servers and websites that are vital to the currency's existence.
 
