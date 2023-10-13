@@ -4,7 +4,7 @@ More than 10 years ago we founded Goldcoin with the ambition of creating the per
 
 The client software is 100% open-source and available on our Github repository.
 
-Since its inception, Goldcoin has been dedicated to utility and on-chain function. We feature 1,120 txs per second with free and instant transactions. This was accomplished by increasing the block interval and block size, and restoring 0-Conf with the removal of RBF.
+Since its inception, Goldcoin has been dedicated to utility and on-chain scaling. We feature 1,120 txs per second with free and instant transactions. This was accomplished by increasing the block interval and block size, and restoring 0-Conf with the removal of RBF.
 
 Goldcoin has approximately 160X the network capacity of BTC with free and instant transactions.
 
