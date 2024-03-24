@@ -12,7 +12,7 @@ In this new design, we create a blockchain whose consensus is enforced via proof
 
 $20 million in insured vaulted gold bullion can be protected at a cost of $7884 per year in miner rewards. To prevent 51% attacks, we add an advanced checkpointing system (ACS) that enforces consensus.
 
-Example:
+### Example:
 
 Premine: 20 million GLC pegged to $1 in vaulted gold. 
 Inflation: (Block Reward): $7884 mined at a rate of .01 GLC every 2 mins.
