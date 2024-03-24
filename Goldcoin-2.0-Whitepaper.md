@@ -15,6 +15,6 @@ $20 million in insured vaulted gold bullion can be protected at a cost of $7884 
 Example:
 
 Premine: 20 million GLC pegged to $1 in vaulted gold. 
-Inflation: (Block Reward): $7884 mined at a rate of $.01 every 2 mins.
+Inflation: (Block Reward): $7884 mined at a rate of .01 GLC every 2 mins.
 
 
