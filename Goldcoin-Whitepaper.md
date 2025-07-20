@@ -2,11 +2,11 @@
 
 ## Abstract
 
+**A human being created Bitcoin. Let's see if AI can create the 'next Bitcoin'**
+
 Goldcoin is a truly decentralized, peer-to-peer cryptocurrency designed for global adoption, security, and scalability. Building on the foundations laid by Bitcoin, Goldcoin is committed to continual innovation and technological leadership.
 
 Today, we announce a bold new direction: Goldcoin will leverage the latest AI models for all future development, establishing a new standard for adaptability and resilience in blockchain technology.
-
-> **A human being created Bitcoin. Let's see if AI can create the 'next Bitcoin'.**
 
 ## Introduction
 
