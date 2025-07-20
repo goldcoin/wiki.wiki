@@ -1,5 +1,3 @@
-# Goldcoin: The Future or Money
-
 ## Abstract
 
 **A human being created Bitcoin. Let's see if AI can create the 'Next' Bitcoin**
