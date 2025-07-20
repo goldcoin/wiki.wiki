@@ -24,13 +24,13 @@ Initially forked from Feathercoin, Goldcoin has evolved through several transfor
 
 Network security is ensured by dual 51% defense systems, working together to safeguard against attacks and volatile mining environments.
 
-## Treasury
+There is one fundamental flaw in the original whitepaper that we originally failed to recognize. It lacks entirely a system for project funding.
 
-A fundamental flaw in the original Bitcoin protocol is the absence of a system for project funding. Without sustainable funding, many pure PoW projects fail as all rewards go exclusively to miners.
+The original protocol had no means by which to fund administration of the network. All proceeds were issued to miners who are focused on their own profitability. This causes the vast majority of pure PoW projects to fail.
 
-To address this, in September 2023, Goldcoin introduced a superblock containing 1,100M coins, establishing a funding target for 110 years. Annual budgets, capped at 10 million GLC and voted on by the development team, are allocated for reserves, talent acquisition, exchange listings, R&D, and infrastructure.
+So, in September of 2023, a superblock containing 1,100M coins was created with a funding target of 110 years. This will be used in part to fuel the operating budget each year. Each annual budget will be voted on by the development team and _shall not exceed 10 million GLC_.
 
-This treasury model ensures the long-term sustainability and continued innovation of the Goldcoin network.
+The annual budgets will be used to build reserves, secure top talent, pay for exchange listings, R&D, and maintaining our network of servers and websites that are vital to the currency's existence.
 
 ## Network
 
