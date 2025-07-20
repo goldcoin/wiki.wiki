@@ -86,7 +86,7 @@ Artificial intelligence has advanced at an exponential rate, making it possible 
 - Enable smarter consensus and governance mechanisms
 - Foster a more adaptive, resilient, and responsive ecosystem
 
-Goldcoin will become a proving ground for what AI can achieve in cryptocurrency development.
+Goldcoin will become a proving ground for what AI can achieve in cryptocurrency development. We have currently deployed Claude Sonnet 4 and Grok 4 and intent to use AI almost exclusively moving forward.
 
 ## Vision
 
