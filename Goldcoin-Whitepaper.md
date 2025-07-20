@@ -1,4 +1,4 @@
-# Goldcoin: An AI Powered Cryptocurrency
+# Goldcoin: The Future or Money
 
 ## Abstract
 
