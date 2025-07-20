@@ -1,4 +1,4 @@
-# Goldcoin: The Next Evolution in Cryptocurrency
+# Goldcoin: The World's First AI Powered Cryptocurrency
 
 ## Abstract
 
