@@ -1,4 +1,4 @@
-# Goldcoin: The First AI Powered Cryptocurrency
+# Goldcoin: An AI Powered Cryptocurrency
 
 ## Abstract
 
