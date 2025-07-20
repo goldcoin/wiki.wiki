@@ -116,8 +116,6 @@ This approach ensures Goldcoin remains secure, innovative, and ahead of evolving
 
 ## Marketing Statement
 
-> **A human being created Bitcoin. Let's see if AI can create the 'next Bitcoin'.**
-
 Goldcoin is more than just another cryptocurrency—it's the world's first blockchain project where AI steers the evolution. Join us as we explore the new frontier of digital money.
 
 ## Conclusion
