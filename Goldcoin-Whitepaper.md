@@ -10,9 +10,13 @@ Today, we announce a bold new direction: Goldcoin will leverage the latest AI mo
 
 ## Introduction
 
-Bitcoin revolutionized digital money, proving that decentralized financial systems are possible. Yet technology never stands still.
+More than 10 years ago we founded Goldcoin with the ambition of creating the perfect form of money. It is based on the original [Bitcoin whitepaper](https://goldcoinproject.org/docs/bitcoin.pdf) with several added improvements.
 
-Goldcoin was created to advance Bitcoin's vision, delivering faster transactions, robust security, and scalable infrastructure. Now, with the integration of state-of-the-art artificial intelligence, Goldcoin is poised to become the world's first AI-driven blockchain ecosystem.
+The client software is 100% open-source and available on our Github repository.
+
+Since its inception, Goldcoin has been dedicated to utility and on-chain scaling. We feature 1,120 txs per second with free and instant transactions. This was accomplished by increasing the block interval and block size, and restoring 0-Conf with the removal of RBF.
+
+Goldcoin has approximately 160X the network capacity of BTC with free and instant transactions.
 
 ## History
 
