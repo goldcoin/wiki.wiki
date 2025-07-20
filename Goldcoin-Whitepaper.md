@@ -4,7 +4,7 @@
 
 Goldcoin is a truly decentralized, peer-to-peer cryptocurrency designed for global adoption, security, and scalability. Building on the foundations laid by Bitcoin, Goldcoin is committed to continual innovation and technological leadership.
 
-Today, we announce a bold new direction: Goldcoin will leverage the latest AI models for all future development, establishing a new standard for adaptability and resilience in blockchain technology.
+In July 2025, we announced our bold new direction: Goldcoin will use the latest AI models for all future development, establishing a new standard for adaptability and resilience in blockchain technology.
 
 ## Introduction
 
