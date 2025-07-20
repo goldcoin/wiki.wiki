@@ -1,6 +1,6 @@
 ## Abstract
 
-**A human being created Bitcoin. Let's see if AI can create the 'Next' Bitcoin**
+**A human being created Bitcoin. Let's see if AI can create the 'Next' Bitcoin.**
 
 Goldcoin is a truly decentralized, peer-to-peer cryptocurrency designed for global adoption, security, and scalability. Building on the foundations laid by Bitcoin, Goldcoin is committed to continual innovation and technological leadership.
 
@@ -8,40 +8,40 @@ In July 2025, we announced our bold new direction: Goldcoin will use the latest 
 
 ## Introduction
 
-More than 10 years ago we founded Goldcoin with the ambition of creating the perfect form of money. It is based on the original [Bitcoin whitepaper](https://goldcoinproject.org/docs/bitcoin.pdf) with several added improvements.
+More than ten years ago, we founded Goldcoin with the ambition of creating the perfect form of money. It is based on the original [Bitcoin whitepaper](https://goldcoinproject.org/docs/bitcoin.pdf) with several added improvements.
 
-The client software is 100% open-source and available on our Github repository.
+The client software is 100% open-source and available on our GitHub repository.
 
-Since its inception, Goldcoin has been dedicated to utility and on-chain scaling. We feature 1,120 txs per second with free and instant transactions. This was accomplished by increasing the block interval and block size, and restoring 0-Conf with the removal of RBF.
+Since its inception, Goldcoin has been dedicated to utility and on-chain scaling. We feature 1,120 transactions per second with free and instant transactions. This was accomplished by increasing the block interval and block size, and restoring 0-Conf with the removal of RBF.
 
-Goldcoin has approximately 160X the network capacity of BTC with free and instant transactions.
+Goldcoin has approximately 160 times the network capacity of BTC with free and instant transactions.
 
 ## History
 
-Goldcoin was launched on May 14th, 2013 on the [bitcointalk.org forum](https://bitcointalk.org/index.php?topic=317568.0).
+Goldcoin was launched on May 14th, 2013, on the [bitcointalk.org forum](https://bitcointalk.org/index.php?topic=317568.0).
 
 Founded with the ambition to create the perfect form of money, Goldcoin is based on the original [Bitcoin whitepaper](https://goldcoinproject.org/docs/bitcoin.pdf) and introduces vital improvements for usability and scalability.
 
-Initially forked from Feathercoin, Goldcoin has evolved through several transformations. The current client software is SegWit free, RBF free, and utilizes its own proprietary difficulty adjustment algorithm, Golden River.
+Initially forked from Feathercoin, Goldcoin has evolved through several transformations. The current client software is SegWit-free, RBF-free, and utilizes its own proprietary difficulty adjustment algorithm, Golden River.
 
 Network security is ensured by dual 51% defense systems, working together to safeguard against attacks and volatile mining environments.
 
 ## Treasury
 
-There is one fundamental flaw in the original whitepaper that we originally failed to recognize. It lacks entirely a system for project funding.
+There is one fundamental flaw in the original whitepaper that we originally failed to recognize: it entirely lacks a system for project funding.
 
 The original protocol had no means by which to fund administration of the network. All proceeds were issued to miners who are focused on their own profitability. This causes the vast majority of pure PoW projects to fail.
 
-So, in September of 2023, a superblock containing 1,100M coins was created with a funding target of 110 years. This will be used in part to fuel the operating budget each year. Each annual budget will be voted on by the development team and _shall not exceed 10 million GLC_.
+So, in September 2023, a superblock containing 1,100 million coins was created with a funding target of 110 years. This will be used in part to fuel the operating budget each year. Each annual budget will be voted on by the development team and _shall not exceed 10 million GLC_.
 
-The annual budgets will be used to build reserves, secure top talent, pay for exchange listings, R&D, and maintaining our network of servers and websites that are vital to the currency's existence.
+The annual budgets will be used to build reserves, secure top talent, pay for exchange listings, fund R&D, and maintain our network of servers and websites that are vital to the currency's existence.
 
 ## Network
 
 Goldcoin is an L1 proof-of-work cryptocurrency using the Scrypt mining algorithm.
 
-- **Transaction Capacity:** 1,120 Tx/s with free and instant transactions
-- **Block Size:** 32MB
+- **Transaction Capacity:** 1,120 transactions/sec with free and instant transactions
+- **Block Size:** 32 MB
 - **Block Confirmation Target:** 120 seconds
 - **Difficulty Retarget:** Performed with each block
 - **Security:** Dual 51% defense system with advanced checkpointing and hash triggers
@@ -58,9 +58,9 @@ A small fee can be paid to gain miner priority if the network experiences heavy 
 
 ## Block Rewards
 
-- Blocks 1 – 200 = 10,000 GLC
-- Blocks 201 – 2,200 = 1,000 GLC
-- Blocks 2,201 – 44,999 = 500 GLC
+- Blocks 1–200 = 10,000 GLC
+- Blocks 201–2,200 = 1,000 GLC
+- Blocks 2,201–44,999 = 500 GLC
 - Block 45,000 reward drops to 45 GLC
 - Block 307,800 reward drops to 31 GLC
 - Block 372,000 reward drops to 4 GLC
@@ -74,7 +74,7 @@ Reward is then reduced each year using the following formula:
 - **Total SB Treasury:** 1,100,000,000
 - **Total Coins:** 1,172,245,700
 
-Block rewards end in year 2100; transaction fees will continue to apply.
+Block rewards end in the year 2100; transaction fees will continue to apply.
 
 ## Why AI Now?
 
@@ -86,7 +86,7 @@ Artificial intelligence has advanced at an exponential rate, making it possible 
 - Enable smarter consensus and governance mechanisms
 - Foster a more adaptive, resilient, and responsive ecosystem
 
-Goldcoin will become a proving ground for what AI can achieve in cryptocurrency development. We have currently deployed Claude Sonnet 4 and Grok 4 and intent to use AI almost exclusively moving forward.
+Goldcoin will become a proving ground for what AI can achieve in cryptocurrency development. We have currently deployed Claude Sonnet 4 and Grok 4 and intend to use AI almost exclusively moving forward.
 
 ## Vision
 
@@ -126,9 +126,9 @@ Goldcoin is more than just another cryptocurrency—it's the world's first block
 
 ## Conclusion
 
-Goldcoin is a proof-of-work cryptocurrency with 160X the transaction capacity of Bitcoin, featuring free and instant transactions. Its innovative treasury model ensures unlimited long-term funding, supporting sustainable growth and continuous advancement.
+Goldcoin is a proof-of-work cryptocurrency with 160 times the transaction capacity of Bitcoin, featuring free and instant transactions. Its innovative treasury model ensures unlimited long-term funding, supporting sustainable growth and continuous advancement.
 
-By embracing artificial intelligence, Goldcoin is building a platform that is secure, adaptive, and positioned to become the 'next Bitcoin'. The future of money is not just decentralized—it is intelligent.
+By embracing artificial intelligence, Goldcoin is building a platform that is secure, adaptive, and positioned to become the 'Next' Bitcoin. The future of money is not just decentralized—it is intelligent.
 
 ## Join the Revolution
 
