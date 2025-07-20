@@ -24,6 +24,8 @@ Initially forked from Feathercoin, Goldcoin has evolved through several transfor
 
 Network security is ensured by dual 51% defense systems, working together to safeguard against attacks and volatile mining environments.
 
+## Treasury
+
 There is one fundamental flaw in the original whitepaper that we originally failed to recognize. It lacks entirely a system for project funding.
 
 The original protocol had no means by which to fund administration of the network. All proceeds were issued to miners who are focused on their own profitability. This causes the vast majority of pure PoW projects to fail.
