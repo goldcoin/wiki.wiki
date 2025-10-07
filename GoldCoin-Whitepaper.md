@@ -1,4 +1,6 @@
-# Goldcoin: Peer-to-Peer Electronic Cash
+## Goldcoin: Building The Perfect Form of Money
+
+---
 
 ## Abstract
 
