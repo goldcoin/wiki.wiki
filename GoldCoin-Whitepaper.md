@@ -29,7 +29,7 @@ We are not bound by convention and believe that experimentation is the best path
 
 The original Bitcoin protocol has no means by which to fund administration of the network. All proceeds are issued to miners who are focused on their own profitability. This causes the vast majority of pure PoW projects to ultimately fail.
 
-In September of 2023, a superblock was created with a targeted to last 109 years. This will be used to fund the operating budget each year. Each annual budget will be voted on by the development team and shall not exceed 10 million GLC.
+In September of 2023, a superblock was created with a target now estimated to exceed 220 years. This will be used to fund the operating budget each year. Each annual budget will be voted on by the development team and shall not exceed 10 million GLC.
 
 These funds will be used to create a security blanket of funding, build reserves, secure top talent, pay for exchange listing, R&D, and maintaining the network of servers and websites that are vital to the currency's success.
 
