@@ -1,4 +1,3 @@
-## Goldcoin (GLC): The Future of Money
 ---
 
 ## Abstract
