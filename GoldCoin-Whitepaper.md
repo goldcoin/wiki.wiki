@@ -1,12 +1,11 @@
-## Goldcoin: Building The Perfect Form of Money
-
+## Goldcoin (GLC): The Future of Money
 ---
 
 ## Abstract
 
 More than 10 years ago we founded Goldcoin with the ambition of creating the perfect form of money, based on the original Bitcoin whitepaper with added improvements.
 
-Goldcoin has approximately 160X the network capacity of BTC with free and instant transactions. However, there was one fundamental flaw in the original whitepaper that we failed to recognize. It lacks a system for operation funding.
+Goldcoin has approximately 160X the network capacity of BTC with free and instant transactions. However, there was one fundamental flaw in the original whitepaper that we failed to recognize. It lacks a system for operational funding.
 
 Since its inception, Goldcoin has been dedicated to make the best overall currency. We feature 1,120 txs per second with free and instant transactions. This was accomplished by increasing the block interval and block size, and restoring 0-Conf with the removal of RBF.
 
