@@ -6,7 +6,7 @@ More than 10 years ago we founded Goldcoin with the ambition of creating the per
 
 Goldcoin has approximately 160X the network capacity of BTC with free and instant transactions. However, there was one fundamental flaw in the original whitepaper that we failed to recognize. It lacks a system for operational funding.
 
-Goldcoin solves this with a treasury, and as of 2026 that treasury is no longer governed by policy. It is governed by consensus. One billion GLC is being locked directly in the chain, released on a fixed annual schedule that no person or team can accelerate.
+Goldcoin solves this with a treasury, and as of 2026 that treasury is no longer governed by policy. It is governed by consensus. One billion GLC is locked directly in the chain, released on a fixed annual schedule that no person or team can accelerate.
 
 Since its inception, Goldcoin has been dedicated to making the best overall currency. We feature 1,120 txs per second with free and instant transactions. This was accomplished by increasing the block interval and block size, and restoring 0-Conf with the removal of RBF.
 
@@ -69,7 +69,7 @@ The original Bitcoin protocol has no means by which to fund administration of th
 
 In September of 2023, a superblock was created to fund the long-term operation of the network.
 
-Beginning in 2026, one billion GLC from that superblock is being locked using OP_CHECKLOCKTIMEVERIFY, a consensus rule that makes an output unspendable until a specified block height is reached. The treasury is split into **200 tranches of 5,000,000 GLC**, each unlocking one year apart, spanning roughly two centuries.
+In August of 2026, one billion GLC from that superblock was locked using OP_CHECKLOCKTIMEVERIFY, a consensus rule that makes an output unspendable until a specified block height is reached. The treasury is split into **200 tranches of 5,000,000 GLC**, each unlocking one year apart, spanning roughly two centuries.
 
 This is not a budget policy. It is a protocol constraint. Every node on the network independently rejects any attempt to spend a tranche before its unlock height. No vote, no key, and no majority of the development team can release funds early. The schedule is published, the transaction is public, and anyone running a node can verify it.
 
