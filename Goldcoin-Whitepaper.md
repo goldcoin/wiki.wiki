@@ -87,7 +87,7 @@ There is one canonical Solana mint. Any other token claiming to be Goldcoin on S
 
 ## The Bridge
 
-The two chains are connected by a lock-and-mint bridge.
+The two chains are connected by a reserve-backed swap bridge.
 
 Sending native L1 GLC to the bridge locks those coins and releases an equal amount of the canonical Solana token. Sending Solana GLC back reverses the operation. Total supply across both chains never changes, and no new coins are ever created. The bridge moves supply between chains. It does not add to it.
 
