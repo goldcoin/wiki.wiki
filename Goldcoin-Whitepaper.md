@@ -79,23 +79,17 @@ Treasury funds are used to build reserves, secure talent, pay for exchange listi
 
 ## Multi-Chain
 
-Goldcoin exists natively on its own Layer 1 proof-of-work chain. It also exists as a token on Solana, which extends Goldcoin's reach to the liquidity, tooling, and user base of one of the largest smart contract ecosystems in operation.
+Goldcoin exists natively on its own Layer 1 proof-of-work chain. It also exists as a token on Solana and Robinhood Chain, which extends Goldcoin's reach to the liquidity, tooling, and user base of two of the largest smart contract ecosystems in operation.
 
-There is one canonical Solana mint. Any other token claiming to be Goldcoin on Solana is not affiliated with this project. The canonical contract address is published on the official website and pinned in the official Telegram group.
+There is one canonical mint on each chain. Any other token claiming to be Goldcoin is not affiliated with this project. The canonical contract addresses are published on the official website and pinned in the official Telegram group.
 
 ---
 
-## The Bridge
+## AI Parity Engine
 
-The two chains are connected by a reserve-backed swap bridge.
+Sluice is Goldcoin’s automated AI parity engine, designed to keep GLC prices aligned across supported blockchains.
 
-Sending native L1 GLC to the bridge locks those coins and releases an equal amount of the canonical Solana token. Sending Solana GLC back reverses the operation. Total supply across both chains never changes, and no new coins are ever created. The bridge moves supply between chains. It does not add to it.
-
-Price parity between the two chains is a separate matter, and it is resolved by arbitrage rather than by decree. Any gap between the L1 and Solana price is an opportunity, and traders closing that gap is the mechanism by which the two markets converge.
-
-To manage that convergence in an orderly way, the bridge launches with a transaction fee and a daily volume throttle. The throttle is a published floor that is raised, never lowered, as the price gap narrows. Each increase is announced. As the two markets approach parity, the constraint is relaxed and eventually removed.
-
-The bridge is currently operating as a limited production pilot.
+It uses intelligent high-frequency market operations to lock values across rails. Different chains. Same Goldcoin price.
 
 ---
 
