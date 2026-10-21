@@ -2,9 +2,11 @@
 
 ## Abstract
 
-More than 10 years ago we founded Goldcoin with the ambition of creating the perfect form of money, based on the original Bitcoin whitepaper with added improvements.
+Over 13 years ago, we founded Goldcoin with the ambition of creating the perfect form of money using the original Bitcoin whitepaper and building improvements.
 
-Goldcoin has approximately 160X the network capacity of BTC with free and instant transactions. However, there was one fundamental flaw in the original whitepaper that we failed to recognize. It lacks a system for operational funding.
+Native Goldcoin has approximately 160X the network capacity of BTC with free and instant transactions. It also features a 51% defense system, advanced automated checkpointing, and a custom Golden River difficulty algorithm.
+
+There was also one glaring flaw in the original Bitcoin whitepaper. It lacked a system for sustainable operational funding.
 
 Goldcoin solves this with a treasury, and as of 2026 that treasury is no longer governed by policy. It is governed by consensus. One billion GLC is locked directly in the chain, released on a fixed annual schedule that no person or team can accelerate.
 
