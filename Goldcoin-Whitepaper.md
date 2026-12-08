@@ -2,17 +2,11 @@
 
 ## Abstract
 
-Over 13 years ago, we founded Goldcoin with the ambition of creating the perfect form of money using the original Bitcoin whitepaper and building improvements.
+Goldcoin launched in 2013 with the ambition of creating the perfect form of money, starting from the original Bitcoin whitepaper and building improvements. For more than 13 years it ran on its own proof-of-work Layer 1 chain.
 
-Native Goldcoin has approximately 160X the network capacity of BTC with free and instant transactions. It also features a 51% defense system, advanced automated checkpointing, and a custom Golden River difficulty algorithm.
+Today Goldcoin lives on Solana and Robinhood Chain. Swarm, our AI parity engine, works to keep GLC at the same price on every chain it supports. Different chains. Same Goldcoin.
 
-There was also one glaring flaw in the original Bitcoin whitepaper. It lacked a system for sustainable operational funding.
-
-Goldcoin solves this with a treasury, and as of 2026 that treasury is no longer governed by policy. It is governed by consensus. One billion GLC is locked directly in the chain, released on a fixed annual schedule that no person or team can accelerate.
-
-Since its inception, Goldcoin has been dedicated to making the best overall currency. We feature 1,120 txs per second with free and instant transactions. This was accomplished by increasing the block interval and block size, and restoring 0-Conf with the removal of RBF.
-
-The source code is 100% open-source and available on our GitHub repository.
+The native Layer 1 chain is being retired. Holders have until January 1, 2028 to swap their L1 GLC for GLC on Solana or Robinhood Chain.
 
 ---
 
@@ -20,23 +14,57 @@ The source code is 100% open-source and available on our GitHub repository.
 
 Goldcoin was launched on May 14th, 2013 on the bitcointalk.org forum.
 
-It was originally forked from Feathercoin and then underwent several transformations. The current version is SegWit free, RBF free, and uses its own proprietary difficulty adjustment algorithm called Golden River.
+It was originally forked from Feathercoin and then underwent several transformations. The final version of the chain is SegWit free, RBF free, and uses its own proprietary difficulty adjustment algorithm called Golden River. The network is protected by dual 51% defense systems that work together protecting the network from attack and harsh mining environments.
 
-The network is protected by dual 51% defense systems that work together protecting the network from attack and harsh mining environments.
+In 2026 Goldcoin launched on Solana and Robinhood Chain. Those chains brought liquidity, wallets, and users that the Layer 1 never had on its own. Keeping a standalone chain alive means maintaining a core client, Electrum servers, and exchange support for a network that sees very little use. That cost is no longer justified, so Goldcoin is moving to the chains where people actually hold and trade it.
 
 We are not bound by convention and believe that experimentation is the best path for finding the formula of perfect money.
 
 ---
 
-## Network
+## Multi-Chain
+
+Goldcoin exists as a token on Solana and Robinhood Chain, two of the largest smart contract ecosystems in operation.
+
+There is one canonical Goldcoin contract on each chain. Any other token using the Goldcoin name is not affiliated with this project. The canonical contract addresses are published on the official website and pinned in the official Telegram group.
+
+More chains may be added over time. Each new chain joins Swarm once it is live.
+
+---
+
+## Swarm, the AI Parity Engine
+
+Swarm is Goldcoin's AI parity engine. Its job is to keep GLC trading at the same price on every supported chain.
+
+Swarm watches prices and pool liquidity on each chain. When the price on one chain drifts away from the others, Swarm sells GLC where it is high and buys where it is low, closing the gap. It trades from inventory held on each chain.
+
+Swarm is not a bridge. Nobody sends coins to it and nobody trades with it directly. It does not set the price of Goldcoin. Buyers and sellers do that. Swarm's only job is to keep the chains in line with each other.
+
+Swarm is developed in public. Progress reports and inventory top-ups are posted in the Goldcoin Telegram development channel.
+
+---
+
+## Layer 1 Retirement
+
+Goldcoin will retire its native Layer 1 chain on January 1, 2028.
+
+Before then, L1 holders can swap their coins for GLC on Solana or Robinhood Chain through goldcoinproject.org. Swap details will be announced on the website and in the official Telegram group when swaps open.
+
+After January 1, 2028, the project will no longer support the Layer 1 chain, its wallets, or its infrastructure.
+
+---
+
+## The Layer 1 Chain (2013 to 2027)
+
+The specifications below describe the original Goldcoin chain.
+
+### Network
 
 The transaction capacity is 1,120 Tx/s with free and instant transactions. Confirmation target of each 32MB block is 160 seconds.
 
 A small fee can be paid to gain miner priority in the event of heavy transaction traffic. 0-Conf is fully supported.
 
----
-
-## Block Targets
+### Block Targets
 
 - 2.5 minute block targets up till block 44,999
 - 2 minute block targets thereafter
@@ -44,13 +72,11 @@ A small fee can be paid to gain miner priority in the event of heavy transaction
 - 60 blocks per difficulty retarget up to block 248,000
 - Difficulty retargets each block thereafter
 
----
+### Block Rewards
 
-## Block Rewards
-
-- Blocks 1 – 200 = 10,000 GLC
-- Blocks 201 – 2,200 = 1,000 GLC
-- Blocks 2,201 – 44,999 = 500 GLC
+- Blocks 1 to 200 = 10,000 GLC
+- Blocks 201 to 2,200 = 1,000 GLC
+- Blocks 2,201 to 44,999 = 500 GLC
 - Block 45,000 reward drops to 45 GLC
 - Block 307,800 reward drops to 31 GLC
 - Block 372,000 reward drops to 4 GLC
@@ -61,49 +87,25 @@ Reward is then reduced each year using the following formula: 50 divided by (1.1
 - Total Blocks: 21,441,000
 - Total Coins: 1,172,245,700
 
-Block reward ends in year 2100. Transaction fees still apply.
+### Treasury
 
----
+In September 2023, a superblock created a treasury on the Layer 1 chain.
 
-## Treasury
+In August 2026, one billion GLC from that treasury was locked using OP_CHECKLOCKTIMEVERIFY, a consensus rule that makes an output unspendable until a specified block height is reached. The treasury is split into 200 tranches of 5,000,000 GLC, each unlocking one year apart. Anyone running a node can verify the lock.
 
-The original Bitcoin protocol has no means by which to fund administration of the network. All proceeds are issued to miners who are focused on their own profitability. This causes the vast majority of pure PoW projects to ultimately fail.
-
-In September of 2023, a superblock was created to fund the long-term operation of the network.
-
-In August of 2026, one billion GLC from that superblock was locked using OP_CHECKLOCKTIMEVERIFY, a consensus rule that makes an output unspendable until a specified block height is reached. The treasury is split into **200 tranches of 5,000,000 GLC**, each unlocking one year apart, spanning roughly two centuries.
-
-This is not a budget policy. It is a protocol constraint. Every node on the network independently rejects any attempt to spend a tranche before its unlock height. No vote, no key, and no majority of the development team can release funds early. The schedule is published, the transaction is public, and anyone running a node can verify it.
-
-Treasury funds are used to build reserves, secure talent, pay for exchange listings, fund research and development, and maintain the network of servers and websites that are vital to the currency's success.
-
----
-
-## Multi-Chain
-
-Goldcoin exists natively on its own Layer 1 proof-of-work chain. It also exists as a token on Solana and Robinhood Chain, which extends Goldcoin's reach to the liquidity, tooling, and user base of two of the largest smart contract ecosystems in operation.
-
-There is one canonical mint on each chain. Any other token claiming to be Goldcoin is not affiliated with this project. The canonical contract addresses are published on the official website and pinned in the official Telegram group.
-
----
-
-## AI Parity Engine
-
-Sluice is Goldcoin’s automated AI parity engine, designed to keep GLC prices aligned across supported blockchains.
-
-It uses intelligent high-frequency market operations to lock values across rails. Different chains. Same Goldcoin price.
+The treasury stays on the Layer 1. It will not be migrated, and those coins will never be spent. Before the first tranche unlocks, we will publish signed transactions that send every tranche to an unspendable output, so anyone can verify that commitment for themselves.
 
 ---
 
 ## Development Model
 
-Goldcoin is developed by a small distributed team working alongside AI systems. This is not a marketing position. It is how the code in this repository is actually written, reviewed, and shipped, and we are transparent about the trajectory.
+Goldcoin is developed by a small distributed team working alongside AI systems. This is not a marketing position. It is how Goldcoin's code is actually written, reviewed, and shipped, and we are transparent about the trajectory.
 
 **Phase 1: AI-assisted development (2024 to 2025).** Human developers write the code. AI is used for research, review, and acceleration.
 
 **Phase 2: AI-led development and release engineering (2026).** AI systems write and test the majority of new code. Humans set direction, approve designs, and hold the keys. Every change passes a human gate before it reaches production.
 
-**Phase 3: AI-managed operations with minimal human oversight (2027 and beyond).** Routine operation of the network and its infrastructure is handled autonomously, with human involvement reserved for judgment and custody.
+**Phase 3: AI-managed operations with minimal human oversight (2027 and beyond).** Routine operations, including Swarm, are handled autonomously, with human involvement reserved for judgment and custody.
 
 Humans remain accountable at every phase. The goal is not to remove people from Goldcoin. It is to let a small team operate at a scale that would otherwise require a large one.
 
@@ -111,6 +113,6 @@ Humans remain accountable at every phase. The goal is not to remove people from 
 
 ## Conclusion
 
-Goldcoin is a proof of work cryptocurrency with 160X the transaction capacity of Bitcoin. It features free and instant transactions. And, unlike other PoW currencies, Goldcoin has access to long-term funding through a treasury that is now enforced by the chain itself rather than by the promises of the people running it.
+Goldcoin spent 13 years as a proof-of-work chain. Its next chapter is one currency across many chains, held together by an AI parity engine instead of a bridge.
 
-This creates a sustainable form of money in the form of digital cash that is free to use, mobile and NFC-payment ready, available on multiple chains, and with faster and greater network capacity than any leading competitor.
+Hold it on Solana or Robinhood Chain. It's the same Goldcoin.
