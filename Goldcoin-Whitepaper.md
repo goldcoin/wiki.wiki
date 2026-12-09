@@ -116,7 +116,7 @@ Goldcoin is developed by a small distributed team working alongside AI systems. 
 
 Humans remain accountable at every phase. The goal is not to remove people from Goldcoin. It is to let a small team operate at a scale that would otherwise require a large one.
 
-# How to Buy Goldcoin
+## How to Buy Goldcoin
 
 Goldcoin lives on Robinhood Chain and Solana. The easiest way to hold both is Phantom, one wallet that supports both chains with swapping built in.
 
