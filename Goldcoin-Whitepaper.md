@@ -26,7 +26,14 @@ We are not bound by convention and believe that experimentation is the best path
 
 Goldcoin exists as a token on Solana and Robinhood Chain, two of the largest smart contract ecosystems in operation.
 
-There is one canonical Goldcoin contract on each chain. Any other token using the Goldcoin name is not affiliated with this project. The canonical contract addresses are published on the official website and pinned in the official Telegram group.
+There is one official Goldcoin contract on each chain:
+
+- Solana: GLCzUtuEUJJRBozMrwH3BN5TEy2T7XftGH8TR3yNX5HH
+  Token name reads "Goldcoin."
+- Robinhood Chain: 0xaf0172ddea4ce60db3ebab05748a00b14fc8e433
+  Token name reads "GOLDCOIN."
+
+Any other token using the Goldcoin name is not affiliated with this project. Always check the full address before you buy. The same addresses are published on goldcoinproject.org and pinned in the official Telegram group.
 
 More chains may be added over time. Each new chain joins Swarm once it is live.
 
