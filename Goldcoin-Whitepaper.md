@@ -8,8 +8,6 @@ Today Goldcoin lives on Solana and Robinhood Chain. Swarm, our AI parity engine,
 
 The native Layer 1 chain is being retired. Holders have until January 1, 2028 to swap their L1 GLC for GLC on Solana or Robinhood Chain.
 
----
-
 ## History
 
 Goldcoin was launched on May 14th, 2013 on the bitcointalk.org forum.
@@ -19,8 +17,6 @@ It was originally forked from Feathercoin and then underwent several transformat
 In 2026 Goldcoin launched on Solana and Robinhood Chain. Those chains brought liquidity, wallets, and users that the Layer 1 never had on its own. Keeping a standalone chain alive means maintaining a core client, Electrum servers, and exchange support for a network that sees very little use. That cost is no longer justified, so Goldcoin is moving to the chains where people actually hold and trade it.
 
 We are not bound by convention and believe that experimentation is the best path for finding the formula of perfect money.
-
----
 
 ## Multi-Chain
 
@@ -33,11 +29,9 @@ There is one official Goldcoin contract on each chain:
 - Robinhood Chain: 0xaf0172ddea4ce60db3ebab05748a00b14fc8e433
   Token name reads "GOLDCOIN."
 
-Any other token using the Goldcoin name is not affiliated with this project. Always check the full address before you buy. The same addresses are published on goldcoinproject.org and pinned in the official Telegram group.
+Any other token using the Goldcoin name is not affiliated with this project. Always check the full address before you buy.
 
 More chains may be added over time. Each new chain joins Swarm once it is live.
-
----
 
 ## Supply
 
@@ -59,8 +53,6 @@ Swarm is not a bridge. Nobody sends coins to it and nobody trades with it direct
 
 Swarm is developed in public. Progress reports and inventory top-ups are posted in the Goldcoin Telegram development channel.
 
----
-
 ## Layer 1 Retirement
 
 Goldcoin will retire its native Layer 1 chain on January 1, 2028.
@@ -68,8 +60,6 @@ Goldcoin will retire its native Layer 1 chain on January 1, 2028.
 Before then, L1 holders can swap their coins for GLC on Solana or Robinhood Chain through goldcoinproject.org. Swap details will be announced on the website and in the official Telegram group when swaps open.
 
 After January 1, 2028, the project will no longer support the Layer 1 chain, its wallets, or its infrastructure.
-
----
 
 ## The Layer 1 Chain (2013 to 2027)
 
@@ -112,8 +102,6 @@ In August 2026, one billion GLC from that treasury was locked using OP_CHECKLOCK
 
 The treasury stays on the Layer 1. It will not be migrated, and those coins will never be spent. Before the first tranche unlocks, we will publish signed transactions that send every tranche to an unspendable output, so anyone can verify that commitment for themselves.
 
----
-
 ## Development Model
 
 Goldcoin is developed by a small distributed team working alongside AI systems. This is not a marketing position. It is how Goldcoin's code is actually written, reviewed, and shipped, and we are transparent about the trajectory.
@@ -125,8 +113,6 @@ Goldcoin is developed by a small distributed team working alongside AI systems. 
 **Phase 3: AI-managed operations with minimal human oversight (2027 and beyond).** Routine operations, including Swarm, are handled autonomously, with human involvement reserved for judgment and custody.
 
 Humans remain accountable at every phase. The goal is not to remove people from Goldcoin. It is to let a small team operate at a scale that would otherwise require a large one.
-
----
 
 ## Conclusion
 
