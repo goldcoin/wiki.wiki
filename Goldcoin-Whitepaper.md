@@ -61,8 +61,6 @@ Before then, L1 holders can swap their coins for GLC on Solana or Robinhood Chai
 
 Swaps are not open yet. Anyone offering you a swap before it is announced, or by private message, is not us.
 
-Mining on the Layer 1 ends when the chain retires. The gap between the mined supply and the maximum supply is not coins still waiting to be mined.
-
 After January 1, 2028, the project will no longer support the Layer 1 chain, its wallets, or its infrastructure.
 
 ## The Layer 1 Chain (2013 to 2027)
