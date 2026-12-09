@@ -39,6 +39,16 @@ More chains may be added over time. Each new chain joins Swarm once it is live.
 
 ---
 
+## Supply
+
+Goldcoin has a separate supply on each chain. They are not added together.
+
+- Solana: 925,300,000 GLC. Fixed supply. No new coins can be minted.
+- Robinhood Chain: 1,000,000,000 GLC. Fixed supply. No new coins can be minted.
+- Layer 1: maximum of 1,172,245,700 GLC. Exactly 1,000,000,000 GLC of the mined supply is locked in the treasury. Live total mined since genesis: https://chainz.cryptoid.info/glc/api.dws?q=totalcoins
+
+Price trackers often show outdated Goldcoin supply figures. The numbers here and on each chain's explorer are the ones to trust.
+
 ## Swarm, the AI Parity Engine
 
 Swarm is Goldcoin's AI parity engine. Its job is to keep GLC trading at the same price on every supported chain.
