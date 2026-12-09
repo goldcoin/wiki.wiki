@@ -114,9 +114,7 @@ Goldcoin is developed by a small distributed team working alongside AI systems. 
 
 **Phase 3: AI-managed operations with minimal human oversight (2027).** Routine operations, including Swarm, are handled autonomously, with human involvement reserved for judgment and custody.
 
-**Phase 4: Decentralized AI operations (research).** We are researching how Goldcoin's AI could run on an open network of independent nodes, so that no single person, company, or server controls it. Goldcoin started from Satoshi's idea of taking the human thumb off the scale. This is that idea applied to AI. It is long-term research, not a commitment or a timeline. There is no node program, staking, or sign-up today. Anyone offering one is not us.
-
-Through Phase 3, humans remain accountable for every change. The goal is not to hand Goldcoin to any one company's AI. It is to let a small team operate at a scale that would otherwise take a large one, and over time to make sure no single person, including the founder, is required for Goldcoin to keep running.
+**Phase 4: Decentralized AI operations outside human control (2028).** We are researching how Goldcoin's AI could run on an open network of independent nodes, so that no single person, company, or server controls it. Goldcoin started from Satoshi's idea of taking the human thumb off the scale. This is that idea applied to AI. There is no node program, staking, or sign-up today. Anyone offering one is not us.
 
 ## How to Buy Goldcoin
 
