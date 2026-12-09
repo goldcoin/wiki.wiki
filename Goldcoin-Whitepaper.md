@@ -100,7 +100,7 @@ Reward is then reduced each year using the following formula: 50 divided by (1.1
 
 ### Treasury
 
-In September 2023, a superblock created a treasury on the Layer 1 chain.
+In September 2023, a superblock created a treasury on the Layer 1 chain. The treasury is part of the Total Coins figure above, not in addition to it.
 
 In August 2026, one billion GLC from that treasury was locked using OP_CHECKLOCKTIMEVERIFY, a consensus rule that makes an output unspendable until a specified block height is reached. The treasury is split into 200 tranches of 5,000,000 GLC, each unlocking one year apart. Anyone running a node can verify the lock.
 
