@@ -121,7 +121,7 @@ Humans remain accountable at every phase. The goal is not to remove people from 
 Goldcoin lives on Robinhood Chain and Solana. The easiest way to hold both is Phantom, one wallet that supports both chains with swapping built in.
 
 1. Download Phantom from phantom.com.
-2. Add funds. Get SOL for Solana, or ETH on Robinhood Chain, inside Phantom or from an exchange.
+2. Add funds. Get SOL for Solana, or ETH on Robinhood Chain, inside Phantom or from an exchange. For Robinhood Chain you can use an aggregator such as [Relay](https://relay.link/).
 3. Open Swap, paste the Goldcoin contract address for the chain you want, and swap.
 
 Robinhood Chain: 0xaf0172ddea4ce60db3ebab05748a00b14fc8e433  
