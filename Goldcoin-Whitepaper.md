@@ -124,7 +124,7 @@ Goldcoin lives on Robinhood Chain and Solana. The easiest way to hold both is Ph
 2. Add funds. Get SOL for Solana, or ETH on Robinhood Chain, inside Phantom or from an exchange.
 3. Open Swap, paste the Goldcoin contract address for the chain you want, and swap.
 
-Robinhood Chain: 0xaf0172ddea4ce60db3ebab05748a00b14fc8e433
+Robinhood Chain: 0xaf0172ddea4ce60db3ebab05748a00b14fc8e433  
 Solana: GLCzUtuEUJJRBozMrwH3BN5TEy2T7XftGH8TR3yNX5HH
 
 Always paste the full address. Never search by name. Dozens of fake tokens use the Goldcoin name. Nobody from Goldcoin will message you privately to help you buy.
