@@ -116,6 +116,21 @@ Goldcoin is developed by a small distributed team working alongside AI systems. 
 
 Humans remain accountable at every phase. The goal is not to remove people from Goldcoin. It is to let a small team operate at a scale that would otherwise require a large one.
 
+# How to Buy Goldcoin
+
+Goldcoin lives on Robinhood Chain and Solana. The easiest way to hold both is Phantom, one wallet that supports both chains with swapping built in.
+
+1. Download Phantom from phantom.com.
+2. Add funds. Get SOL for Solana, or ETH on Robinhood Chain, inside Phantom or from an exchange.
+3. Open Swap, paste the Goldcoin contract address for the chain you want, and swap.
+
+Robinhood Chain: 0xaf0172ddea4ce60db3ebab05748a00b14fc8e433
+Solana: GLCzUtuEUJJRBozMrwH3BN5TEy2T7XftGH8TR3yNX5HH
+
+Always paste the full address. Never search by name. Dozens of fake tokens use the Goldcoin name. Nobody from Goldcoin will message you privately to help you buy.
+
+Liquidity is still small, so bigger trades move the price. Check the quote before you confirm.
+
 ## Conclusion
 
 Goldcoin spent 13 years as a proof-of-work chain. Its next chapter is one currency across many chains, held together by an AI parity engine instead of a bridge.
