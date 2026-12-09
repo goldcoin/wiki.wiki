@@ -65,6 +65,10 @@ Mining on the Layer 1 ends when the chain retires. The gap between the mined sup
 
 After January 1, 2028, the project will no longer support the Layer 1 chain, its wallets, or its infrastructure.
 
+## The Layer 1 Chain (2013 to 2027)
+
+The specifications below describe the original Goldcoin chain.
+
 ### Network
 
 The transaction capacity is 1,120 Tx/s with free and instant transactions. Confirmation target of each 32MB block is 160 seconds.
