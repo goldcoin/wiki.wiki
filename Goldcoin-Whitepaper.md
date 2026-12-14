@@ -120,11 +120,13 @@ Goldcoin started from Satoshi's idea of taking the human thumb off the scale. Th
 
 ## How to Buy Goldcoin
 
-Goldcoin lives on Robinhood Chain and Solana. The easiest way to hold both is Phantom, one wallet that supports both chains with swapping built in.
+Goldcoin lives on Solana and Robinhood Chain. The easiest way to buy and hold both is Phantom. One wallet, one account, both chains, with swapping built in.
 
 1. Download [Phantom](https://phantom.com/).
-2. Add funds. For Solana Goldcoin, buy SOL in Phantom. For Robinhood Chain Goldcoin you need ETH on Robinhood Chain. [Relay](https://relay.link/) can move funds there from most other chains.
-3. Open Swap, paste the Goldcoin contract address for the chain you want, and swap.
+2. Buy SOL in Phantom.
+3. Open Swap. Under "You receive," pick the network you want, paste the Goldcoin contract address for that chain, and swap.
+
+That's it. Phantom moves your funds between chains for you, so you don't need a bridge or a second app. You can swap GLC from one chain to the other the same way.
 
 Robinhood Chain: 0xaf0172ddea4ce60db3ebab05748a00b14fc8e433  
 Solana: GLCzUtuEUJJRBozMrwH3BN5TEy2T7XftGH8TR3yNX5HH
