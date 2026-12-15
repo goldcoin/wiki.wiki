@@ -22,10 +22,12 @@ We are not bound by convention and believe that experimentation is the best path
 
 Goldcoin exists as a token on Solana and Robinhood Chain, two of the largest smart contract ecosystems in operation.
 
-There is one official Goldcoin contract on each chain:
+There are official Goldcoin contracts on each chain:
 
-- Solana: GLCzUtuEUJJRBozMrwH3BN5TEy2T7XftGH8TR3yNX5HH
-  Token name reads "Goldcoin."
+- Solana V2: GLC282XmyaChfhgiZdwzX5EJMovvUbejG4RkkzZuiZQ8
+  Token name reads "Goldcoin V2." V1 to V2 swaps are not open yet. Hold your V1 until the swap sequence is announced on official channels.
+- Solana V1: GLCzUtuEUJJRBozMrwH3BN5TEy2T7XftGH8TR3yNX5HH
+  Token name reads "Goldcoin." V1 holders will be able to swap one for one into V2.
 - Robinhood Chain: 0xaf0172ddea4ce60db3ebab05748a00b14fc8e433
   Token name reads "GOLDCOIN."
 
