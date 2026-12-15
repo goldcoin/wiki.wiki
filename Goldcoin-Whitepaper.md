@@ -40,12 +40,15 @@ More chains may be added over time. Each new chain joins Swarm once it is live.
 Goldcoin has a separate supply on each chain. They are not added together.
 
 - Solana V1: 925,338,181 GLC. Fixed supply. No new coins can be minted.
-- Solana V2: 1,075,338,181 GLC. 925,338,181 matches V1's supply and is held for V1 holders to swap one for one. 150,000,000 is held in a separate reserve for the L1 swap. Whatever is not claimed when the L1 retires is burned.
-  V2 has a mint function, because cross-chain mint and burn needs it. It is held by a 2 of 3 Squads multisig. All three keys belong to the founder. It is not being used. It will only be switched on for mint and burn after more testing and an outside review.  
-
-Multisig: D7WbrH4GuegejdsS4fv25hc6xDW9wF1svBWwdAEHbjLt  
-Swap vault: AijS8hFQ56LZTaCsXPocZw27gLpaNapFyH2UhhXHAJcS  
-L1 reserve: AF8hpZT46hffnZYoCnQWqmPSCQV8mqQcF9NbwSvanMa4
+- Solana V2: 1,075,338,181 GLC.
+  - 925,338,181 matches V1's supply and is held for V1 holders to swap one for one.
+  - 150,000,000 is held in a separate reserve for the L1 swap. Whatever is not claimed when the L1 retires is burned.
+  - V2 has a mint function, because cross-chain mint and burn needs it. It is held by a 2 of 3 Squads multisig. All three keys belong to the founder. It is not being used. It will only be switched on for mint and burn after more testing and an outside review.
+  - Multisig: `D7WbrH4GuegejdsS4fv25hc6xDW9wF1svBWwdAEHbjLt`
+  - Swap vault: `AijS8hFQ56LZTaCsXPocZw27gLpaNapFyH2UhhXHAJcS`
+  - L1 reserve: `AF8hpZT46hffnZYoCnQWqmPSCQV8mqQcF9NbwSvanMa4`
+- Robinhood Chain: 1,000,000,000 GLC. Fixed supply. No new coins can be minted.
+- Layer 1: maximum of 1,172,245,700 GLC. Exactly 1,000,000,000 GLC of the mined supply is locked in the treasury. Live total mined since genesis: https://chainz.cryptoid.info/glc/api.dws?q=totalcoins
 
 - Robinhood Chain: 1,000,000,000 GLC. Fixed supply. No new coins can be minted.
 - Layer 1: maximum of 1,172,245,700 GLC. Exactly 1,000,000,000 GLC of the mined supply is locked in the treasury. Live total mined since genesis: https://chainz.cryptoid.info/glc/api.dws?q=totalcoins
