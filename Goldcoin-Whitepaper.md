@@ -28,8 +28,10 @@ There are official Goldcoin contracts on each chain:
   Token name reads "Goldcoin V2." V1 to V2 swaps are not open yet. Hold your V1 until the swap sequence is announced on official channels.
 - Solana V1: GLCzUtuEUJJRBozMrwH3BN5TEy2T7XftGH8TR3yNX5HH
   Token name reads "Goldcoin." V1 holders will be able to swap one for one into V2.
-- Robinhood Chain: 0xaf0172ddea4ce60db3ebab05748a00b14fc8e433
-  Token name reads "GOLDCOIN."
+- Robinhood Chain V2: 0x3Be5596288F797e5C7e7ED1CE625b0DEe3590cAf
+  Token name reads "Goldcoin V2." Old Robinhood GLC holders from the snapshot will be able to swap one for one. The swap isn't open yet.
+- Robinhood Chain (old): 0xaf0172ddea4ce60db3ebab05748a00b14fc8e433
+  Token name reads "GOLDCOIN." Coins bought after the snapshot can't be swapped.
 
 Any other token using the Goldcoin name is not affiliated with this project. Always check the full address before you buy.
 
@@ -47,7 +49,10 @@ Goldcoin has a separate supply on each chain. They are not added together.
   - Multisig: `D7WbrH4GuegejdsS4fv25hc6xDW9wF1svBWwdAEHbjLt`
   - Swap vault: `AijS8hFQ56LZTaCsXPocZw27gLpaNapFyH2UhhXHAJcS`
   - L1 reserve: `AF8hpZT46hffnZYoCnQWqmPSCQV8mqQcF9NbwSvanMa4`
-- Robinhood Chain: 1,000,000,000 GLC. Fixed supply. No new coins can be minted.
+- Robinhood Chain V2: 1,000,000,000 GLC, matching the old Robinhood supply, held for old Robinhood holders to swap one for one.
+  - Like Solana V2, it has a mint function for cross-chain mint and burn, held by a 2 of 3 Safe multisig. All three keys belong to the founder. It is not being used.
+  - Safe: `0x1960e37935c213dF95DEe484266b01042A1D0922`
+- Robinhood Chain (old): 1,000,000,000 GLC. Fixed supply.
 - Layer 1: maximum of 1,172,245,700 GLC. Exactly 1,000,000,000 GLC of the mined supply is locked in the treasury. Live total mined since genesis: https://chainz.cryptoid.info/glc/api.dws?q=totalcoins
 
 Price trackers often show outdated Goldcoin supply figures. The numbers here and on each chain's explorer are the ones to trust.
@@ -145,7 +150,7 @@ Goldcoin lives on Solana and Robinhood Chain. The easiest way to buy and hold bo
 
 That's it. Phantom moves your funds between chains for you, so you don't need a bridge or a second app. You can swap GLC from one chain to the other the same way.
 
-Robinhood Chain: 0xaf0172ddea4ce60db3ebab05748a00b14fc8e433  
+Robinhood Chain: 0x3Be5596288F797e5C7e7ED1CE625b0DEe3590cAf
 Solana: GLC282XmyaChfhgiZdwzX5EJMovvUbejG4RkkzZuiZQ8
 
 Always paste the full address. Never search by name. Dozens of fake tokens use the Goldcoin name. Nobody from Goldcoin will message you privately to help you buy.
