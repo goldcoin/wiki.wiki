@@ -25,9 +25,9 @@ Goldcoin exists as a token on Solana and Robinhood Chain, two of the largest sma
 There are official Goldcoin contracts on each chain:
 
 - Solana V2: GLC282XmyaChfhgiZdwzX5EJMovvUbejG4RkkzZuiZQ8
-  Token name reads "Goldcoin V2." V1 to V2 swaps are not open yet. Hold your V1 until the swap sequence is announced on official channels.
+  Token name reads "Goldcoin V2." V1 to V2 swaps are open until December 31. See V1 to V2 Swap.
 - Solana V1: GLCzUtuEUJJRBozMrwH3BN5TEy2T7XftGH8TR3yNX5HH
-  Token name reads "Goldcoin." V1 holders will be able to swap one for one into V2.
+  Token name reads "Goldcoin." Wallets in the snapshot can swap one for one into V2. V1 bought after the snapshot can't be swapped.
 - Robinhood Chain V2: 0x3Be5596288F797e5C7e7ED1CE625b0DEe3590cAf
   Token name reads "Goldcoin V2." Old Robinhood GLC holders from the snapshot will be able to swap one for one. The swap isn't open yet.
 - Robinhood Chain (old): 0xaf0172ddea4ce60db3ebab05748a00b14fc8e433
@@ -61,8 +61,8 @@ Price trackers often show outdated Goldcoin supply figures. The numbers here and
 
 Solana V1 holders can swap one for one into V2 at https://swap.goldcoinproject.org. That's the only official swap page.
 
-- Only wallets in the V1 snapshot can swap. The snapshot slot is announced in advance in the official Telegram and on X.
-- The swap is open for 14 days. Don't move your V1 until you've swapped.
+- Only wallets in the V1 snapshot, taken December 17, can swap.
+- The swap is open until December 31. Don't move your V1 until you've swapped.
 - V2 that's never claimed stays in the swap vault, untouched, until we announce what happens to it.
 
 ## Swarm, the AI Parity Engine
@@ -150,7 +150,7 @@ Goldcoin lives on Solana and Robinhood Chain. The easiest way to buy and hold bo
 
 That's it. Phantom moves your funds between chains for you, so you don't need a bridge or a second app. You can swap GLC from one chain to the other the same way.
 
-Robinhood Chain: 0x3Be5596288F797e5C7e7ED1CE625b0DEe3590cAf
+Robinhood Chain: 0x3Be5596288F797e5C7e7ED1CE625b0DEe3590cAf  
 Solana: GLC282XmyaChfhgiZdwzX5EJMovvUbejG4RkkzZuiZQ8
 
 Always paste the full address. Never search by name. Dozens of fake tokens use the Goldcoin name. Nobody from Goldcoin will message you privately to help you buy.
