@@ -29,7 +29,7 @@ There are official Goldcoin contracts on each chain:
 - Solana V1: GLCzUtuEUJJRBozMrwH3BN5TEy2T7XftGH8TR3yNX5HH
   Token name reads "Goldcoin." Wallets in the snapshot can swap one for one into V2. V1 bought after the snapshot can't be swapped.
 - Robinhood Chain V2: 0x3Be5596288F797e5C7e7ED1CE625b0DEe3590cAf
-  Token name reads "Goldcoin V2." Old Robinhood GLC holders from the snapshot will be able to swap one for one. The swap isn't open yet.
+  Token name reads "Goldcoin V2." Old Robinhood GLC holders from the snapshot can swap one for one until January 1. See V1 to V2 Swap.
 - Robinhood Chain (old): 0xaf0172ddea4ce60db3ebab05748a00b14fc8e433
   Token name reads "GOLDCOIN." Coins bought after the snapshot can't be swapped.
 
@@ -59,21 +59,12 @@ Price trackers often show outdated Goldcoin supply figures. The numbers here and
 
 ## V1 to V2 Swap
 
-Solana V1 holders can swap one for one into V2 at https://swap.goldcoinproject.org. That's the only official swap page.
+Holders on both chains can swap one for one into V2 at https://swap.goldcoinproject.org. That's the only official swap page. Pick Solana or Robinhood Chain there.
 
-- Only wallets in the V1 snapshot, taken December 17, can swap.
-- The swap is open until December 31. Don't move your V1 until you've swapped.
-- V2 that's never claimed stays in the swap vault, untouched, until we announce what happens to it.
-
-## Swarm, the AI Parity Engine
-
-Swarm is Goldcoin's AI parity engine. Its job is to keep GLC trading at the same price on every supported chain.
-
-Swarm watches prices and pool liquidity on each chain. When the price on one chain drifts away from the others, Swarm sells GLC where it is high and buys where it is low, closing the gap. It trades from inventory held on each chain.
-
-Swarm is not a bridge. Nobody sends coins to it and nobody trades with it directly. It does not set the price of Goldcoin. Buyers and sellers do that. Swarm's only job is to keep the chains in line with each other.
-
-Swarm is developed in public. Progress reports and inventory top-ups are posted in the Goldcoin Telegram development channel.
+- Solana: only wallets in the V1 snapshot, taken December 17, can swap. Open until December 31.
+- Robinhood Chain: only wallets in the snapshot taken at block 140,604,212 on December 17 can swap. Open until January 1.
+- Don't move your old coins until you've swapped.
+- V2 that's never claimed stays where it is, untouched, until we announce what happens to it.
 
 ## Layer 1 Retirement
 
