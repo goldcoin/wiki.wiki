@@ -6,7 +6,7 @@ Goldcoin launched in 2013 with the ambition of creating the perfect form of mone
 
 Today Goldcoin lives on Solana and Robinhood Chain. Swarm, our AI parity engine, works to keep GLC at the same price on every chain it supports. Different chains. Same Goldcoin.
 
-The native Layer 1 chain is being retired. Holders have until January 1, 2028 to swap their L1 GLC for GLC on Solana or Robinhood Chain.
+The native Layer 1 chain is being retired. Holders have until January 1, 2028 to swap their L1 GLC for GLC on Solana.
 
 ## History
 
@@ -70,7 +70,7 @@ Holders on both chains can swap one for one into V2 at https://swap.goldcoinproj
 
 Goldcoin will retire its native Layer 1 chain on January 1, 2028.
 
-Before then, L1 holders can swap their coins for GLC on Solana or Robinhood Chain through goldcoinproject.org. Swap details will be announced on the website and in the official Telegram group when swaps open.
+Before then, L1 holders can swap their coins for GLC on Solana through goldcoinproject.org. Swap details will be announced on the website and in the official Telegram group when swaps open.
 
 Swaps are not open yet. Anyone offering you a swap before it is announced, or by private message, is not us.
 
