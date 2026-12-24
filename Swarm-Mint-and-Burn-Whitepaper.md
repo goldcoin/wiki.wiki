@@ -1,137 +1,141 @@
 # Swarm Mint and Burn
 
-**Draft proposal for public review. Nothing in this paper is live.**
-Version 0.1, December 14, 2026
+**Tested on test networks. Not live yet.**
+Version 0.2, December 23, 2026
 
-This paper describes a design we have not built yet. We are publishing it early because that is how open source works. Read it, break it, and tell us where it is wrong. Building starts on testnets only after the design holds up to review.
+This paper describes how Swarm will move GLC between Robinhood Chain and Solana. It replaces version 0.1, which was a proposal written before any code existed. The design got smaller and simpler once we built it.
 
 ## Abstract
 
-Goldcoin trades on Solana and Robinhood Chain. Swarm, our AI parity engine, keeps GLC at the same price on both by selling where it is high and buying where it is low.
+Goldcoin trades on Solana and Robinhood Chain. Swarm, our AI parity engine, works to keep GLC at the same price on both by selling where it is high and buying where it is low.
 
-That works, but it is not sustainable. Buyers favor one chain, so Swarm's inventory on that chain drains and has to be refilled by hand. Trading alone cannot move supply from one chain to the other.
+Buyers have favored Solana, so Swarm's Solana inventory drains while its Robinhood inventory grows. Trading alone can't move supply from one chain to the other.
 
-We propose a new version of GLC (V2) where Swarm can move supply between chains itself. It burns GLC on the chain with too much and mints the same amount on the chain with too little. Total supply never changes. No outside bridge or third-party framework is involved.
+Mint and burn fixes that. Swarm burns its own GLC on Robinhood Chain and the same amount is minted to Swarm on Solana. Moving coins this way never adds to the total supply.
 
 ## The problem
 
-Today each chain has its own fixed supply. When buyers favor Solana GLC, the Solana price rises above Robinhood. Swarm closes the gap by selling Solana GLC and buying Robinhood GLC. Every time it does, its Solana inventory shrinks and its Robinhood inventory grows.
+When buyers favor Solana GLC, its price rises above Robinhood Chain. Swarm closes the gap by selling GLC on Solana and buying it on Robinhood Chain. Every time it does, it holds less on Solana and more on Robinhood Chain.
 
-Over Swarm's life we have refilled its Solana wallet with about 100 million GLC from the founder's own holdings. Even with no other selling, the Solana side runs out in a matter of months. When it does, parity breaks.
+Before V2, we refilled Swarm's Solana wallet with about 100 million GLC from the founder's own holdings. That isn't sustainable. Buying GLC on Solana to refill it pushes the price gap the wrong way.
 
-Refilling by buying Solana GLC on the open market pushes the price gap the wrong way. The only real fix is to move supply itself.
+The real fix is to move supply itself.
 
 ## The idea
 
-Burn on one chain, mint the same amount on the other.
+Burn on one chain. Mint the same amount on the other.
 
-Example: Swarm holds 70 million GLC on Robinhood Chain and 20 million on Solana. It burns 25 million on Robinhood Chain. Once that burn is final, it mints 25 million on Solana. Swarm now holds about 45 million on each side.
+Example: Swarm burns 1,000,000 GLC on Robinhood Chain. Once that burn is final, 1,000,000 GLC is minted to Swarm's wallet on Solana.
 
-- Total supply across both chains is unchanged.
-- No trade touches either pool, so the price does not move.
-- Nobody has to refill anything by hand.
+- The total across both chains is the same as before.
+- No trade touches either pool, so the move itself doesn't change the price.
+- Swarm still trades to close price gaps, exactly as it does today. Mint and burn only refills its inventory.
 
-Swarm still trades to close price gaps, exactly as it does today. Mint and burn only refills its inventory.
+It runs in one direction for now: Robinhood Chain to Solana. That's the direction Swarm needs. The other direction would be built and tested separately, if demand turns.
 
-Burn and mint across chains is not new. Large stablecoins and many tokens use it. What we believe is new is an AI parity engine that rebalances its own coin this way, with no outside bridge.
+Burn and mint across chains is not new. Large stablecoins and many tokens use it. We are using it to refill an AI parity engine.
 
 ## The one rule
 
-**Total supply never changes.**
+**A move never adds coins.**
 
-At V2 launch, the total supply across both chains is fixed and published. At any moment:
+Every mint must match one finalized burn of the same amount, and each burn can be used only once.
 
-> Solana supply + Robinhood Chain supply + GLC burned and not yet minted = starting total supply
+The total supply of V2 today is 2,075,338,181 GLC across both chains. Once mint and burn is live, this should hold at any moment:
 
-Anyone can check this. If it ever fails, the system stops. Everything below exists to protect this one rule.
+> Solana V2 supply + Robinhood Chain V2 supply + burns not yet minted + coins holders burned themselves = the total when mint and burn was switched on
 
-## How it works
+Anyone can read both supplies on chain. Holders can burn their own coins on either chain, so the total can go down. A move can't make it go up.
 
-Each chain gets a V2 token and a small contract we call the **gate**. The gate is the only thing allowed to mint or burn V2 GLC. No person and no server key can mint directly.
+## The pieces
 
-### Step 1. Burn
+**The burn contract, on Robinhood Chain.** It burns Swarm's own GLC and records a permanent receipt with a number and an amount. It has no owner, can't be changed, and can't mint. It allows only one move at a time.
 
-Swarm sends GLC to the gate on the source chain and asks to move it to the other chain. The gate burns it and records a burn receipt: a unique number, the amount, and the destination chain.
+**The gate, on Solana.** A program that will hold the V2 mint authority. It mints only when its rules are met, and only to one Swarm wallet that is fixed in the program.
 
-### Step 2. Wait for finality
+**The checker.** A separate service on its own server, with a different hosting company, its own keys, and its own data providers. It doesn't take Swarm's word for anything. It confirms each burn for itself before it signs.
 
-Nothing happens until the burn is final and cannot be undone. On Robinhood Chain that takes roughly 15 to 20 minutes. Solana is faster.
+**The watcher.** It matches every mint to a burn, one by one, and checks the total supply. If something doesn't match, it pauses the gate.
 
-### Step 3. Attest
+## How a move works
 
-Several independent checkers, called **attesters**, each watch the source chain on their own. Each runs on separate infrastructure with its own key. When an attester sees the finalized burn, it signs a statement: this burn happened, with this number, for this amount, to this chain.
-
-### Step 4. Mint
-
-Swarm takes the signed statements to the gate on the destination chain. The gate mints only if every check passes:
-
-- Enough attesters signed (for example, 3 of 5).
-- That burn number has never been used before.
-- The amount is within the daily mint cap.
-- The destination is an approved Swarm inventory wallet.
-- The system is not paused.
+1. **Burn.** Swarm burns GLC on Robinhood Chain and the contract records the receipt.
+2. **Wait.** Nothing happens until the burn is final and can't be undone. That usually takes about 15 minutes, but the rule is finality, not a timer.
+3. **Check.** The checker looks up the burn on its own, using two data providers that must agree.
+4. **Mint.** Swarm and the checker both sign the same transaction. The gate mints only if all of this is true:
+   - Both signatures are there.
+   - That burn number has never been used.
+   - The amount is within the limits.
+   - The gate isn't paused.
 
 If any check fails, nothing is minted.
 
-## Safety
+If something crashes after the burn, the system finds the receipt and finishes that move. It doesn't burn again.
 
-At our size the biggest danger is not an attacker. It is our own bug: a mint that happens without a matching burn. So the limits live in the contracts, not just in Swarm's code.
+## Limits
 
-- **No single key can mint.** Minting needs signatures from several independent attesters. Swarm alone cannot do it. The founder alone cannot do it.
-- **Each burn is used once.** Burn numbers are tracked on chain. A replayed or duplicated attestation is rejected.
-- **Daily mint cap.** A hard limit on how much the gate can mint per day. Even a total failure can only do limited damage before someone notices.
-- **Mint only to Swarm.** At first, minted GLC can only go to approved Swarm wallets, not to arbitrary addresses. Users never touch the gate.
-- **Independent supply watcher.** A separate service checks the one rule continuously. If supply is off by any amount, it pauses both gates.
-- **Easy to stop, hard to restart.** Any attester or the supply watcher can pause the system. Unpausing, or changing any setting, needs a multisig and a public time delay, so every change is visible on chain before it takes effect.
-- **Outside review.** We will not call this secure until it has been reviewed by people outside the project.
+- 1,000,000 GLC per move.
+- 2,000,000 GLC in any 24 hours.
+- One move at a time.
+- The first live move will be 10,000 GLC.
+
+At our size the biggest danger is our own bug, so these limits are enforced by the code on chain. They keep the damage small if something goes wrong.
+
+## Pausing and changes
+
+The gate can be paused right away by Swarm, the checker, the watcher, or the founder.
+
+Unpausing it, replacing its keys, or upgrading its code takes a vote by our Solana multisig, which has a 48 hour time lock. Those changes are visible on chain for 48 hours before they can take effect.
+
+The same multisig can take the mint authority back from the gate, but only while the gate is paused and only after the same 48 hours.
+
+## What you are trusting
+
+A few things to know. Who holds the multisig keys is covered in the Supply section of the [Goldcoin Whitepaper](https://github.com/goldcoin/wiki/wiki/Goldcoin-Whitepaper).
+
+- **There is no outside audit.** The code was written by AI and reviewed by a second AI. No outside firm has audited it and none is scheduled.
+- **The Solana gate can be upgraded.** An upgrade could change the limits or the rules. It takes the multisig and the 48 hour wait.
+- **Robinhood Chain still has a mint function outside this system.** That token's minter is permanently set to our Safe multisig, and the Safe has no time lock. Mint and burn doesn't use it. If it were ever used, the supply on chain would show it.
+
+What you don't have to trust is the count. Every burn, every mint, and both supplies are public.
 
 ## Why not use an existing bridge framework
 
-Frameworks like Chainlink CCIP and LayerZero exist for exactly this, and they are mature. We considered them.
+Chainlink CCIP and LayerZero exist for this and they are mature. We considered them and chose to build our own because:
 
-We chose to build it ourselves because:
+- Only Swarm uses it, and only to its own wallet. That needs far less code than a public bridge.
+- It keeps the system under Goldcoin's own design, with no third party in the loop.
+- The limits are small, so we can learn while the stakes are low.
 
-- It keeps the system fully under Goldcoin's own design, with no third party in the loop.
-- Users never use it. Only Swarm moves coins, to its own wallets, which keeps the attack surface small.
-- The project is small and early, which gives us time to build carefully, test in the open, and get it right before it carries real weight.
+Custom bridges are some of the most attacked code in crypto. That's why this one does so little.
 
-We know custom bridges are the most attacked code in crypto. That is why this paper is public before any code exists. Reviewers who think we should use a framework instead are welcome to make that case.
+## Holders don't need to do anything
 
-## What happens to V1
+This is not a public bridge. Swarm is the only user. You never send coins to it, connect a wallet to it, or approve anything for it.
 
-V1 GLC on each chain keeps trading, and the current Swarm keeps running on it, untouched, while V2 is built and tested.
+If anyone asks you to use Swarm mint and burn, or sends you a link to it, it's a scam.
 
-When V2 is ready:
+This is also separate from the V1 to V2 swap. That swap is at https://swap.goldcoinproject.org and it has a closing date: December 31, 2026 for Solana and January 1, 2027 for Robinhood Chain. See the [Goldcoin Whitepaper](https://github.com/goldcoin/wiki/wiki/Goldcoin-Whitepaper) for details.
 
-1. A one-for-one swap opens on each chain: send in V1, get V2 back. No deadline. No holder is forced or rushed.
-2. Swarm moves to the V2 pools the same day the swap opens. V1 parity ends only once every holder has a way out.
-3. V2 pools start small at the V1 price and grow over time.
+## Testing so far
 
-Swap addresses will be announced only through official Goldcoin channels. Anyone offering a swap before then, or by private message, is not us.
+The full system has run on Robinhood Chain testnet and Solana devnet, using test coins.
 
-## Build plan
+- Six burns, six matching mints.
+- On the sixth, one of Swarm's services stopped right after the burn. We restarted it and the move finished with no second burn.
+- We tested reused burns, missing signatures, amounts over the limit, and minting while paused. The gate refused them.
 
-1. **Design review.** This paper. Human review and AI review, as many rounds as it takes.
-2. **Testnets.** Build on Solana devnet and Robinhood Chain testnet, where mistakes cost nothing.
-3. **Break it on purpose.** Duplicate mints, replayed burns, burns that never finalize, crashed attesters, supply mismatches. Everything should stop cleanly.
-4. **Quiet mainnet test.** V2 deployed with small pools and small amounts.
-5. **Outside review.** Fix what it finds.
-6. **Migration.** Open the swap.
+## What happens next
 
-More chains, including BNB Chain, join after V2 is live.
+1. Deploy the burn contract and the gate on the main networks, with the gate paused.
+2. Move the Solana V2 mint authority to the gate, by multisig vote.
+3. Make one live move of 10,000 GLC and check it from both sides.
+4. Let Swarm use it within the limits above, and watch it closely.
 
-## Questions for reviewers
-
-We want your help most on these:
-
-1. Are attesters on separate infrastructure enough, or does the attester set itself become the weak point? How many, and who should run them?
-2. What daily mint cap makes sense for a project this size?
-3. Is restricting mints to Swarm wallets the right starting point, or should holders eventually be able to move GLC across chains themselves?
-4. How should the gates handle a burn that is final on the source chain but never minted on the destination?
-5. What is the best way to publish the supply check so anyone can verify it without trusting us?
-6. Should the L1 swap reserve be part of V2's starting supply?
-7. What did we miss?
+We'll add the contract addresses to this page when they are live.
 
 ## Status
 
-Draft proposal. Nothing described here exists yet. Current Goldcoin on Solana and Robinhood Chain is V1, and the current Swarm trades only. Feedback is open in the Goldcoin Telegram development topic.
+Tested on test networks. Not live. Swarm still refills its inventory without it.
+
+Found a problem? Tell us in the Goldcoin Telegram development topic.
