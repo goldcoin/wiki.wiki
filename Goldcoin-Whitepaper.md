@@ -39,20 +39,22 @@ More chains may be added over time. Each new chain joins Swarm once it is live.
 
 ## Supply
 
-Goldcoin has a separate supply on each chain. They are not added together.
+Goldcoin's total supply today is 2,075,338,181 GLC: 1,075,338,181 on Solana V2 and 1,000,000,000 on Robinhood Chain V2. No new coins are being added.
 
-- Solana V1: 925,338,181 GLC. Fixed supply. No new coins can be minted.
+Satoshi fixed Bitcoin's supply because he couldn't find a fair way to adjust it without trusting someone. We think that may be solvable. Until it is, Goldcoin's supply is fixed, and nothing changes without public notice well ahead of time.
+
 - Solana V2: 1,075,338,181 GLC.
   - 925,338,181 matches V1's supply and is held in the swap vault for V1 holders to swap one for one. See V1 to V2 Swap.
   - 150,000,000 is held in a separate reserve for the L1 swap. Whatever is not claimed when the L1 retires is burned.
-  - V2 has a mint function, because cross-chain mint and burn needs it. It is held by a 2 of 3 Squads multisig. All three keys belong to the founder. It is not being used. It will only be switched on for mint and burn after more testing and an outside review.
+  - V2 has a mint function, because cross-chain mint and burn needs it. It is held by a 2 of 3 Squads multisig. All three keys belong to the founder. It is not being used.
   - Multisig: `D7WbrH4GuegejdsS4fv25hc6xDW9wF1svBWwdAEHbjLt`
   - Swap vault: `AijS8hFQ56LZTaCsXPocZw27gLpaNapFyH2UhhXHAJcS`
   - L1 reserve: `AF8hpZT46hffnZYoCnQWqmPSCQV8mqQcF9NbwSvanMa4`
 - Robinhood Chain V2: 1,000,000,000 GLC, matching the old Robinhood supply, held for old Robinhood holders to swap one for one.
   - Like Solana V2, it has a mint function for cross-chain mint and burn, held by a 2 of 3 Safe multisig. All three keys belong to the founder. It is not being used.
   - Safe: `0x1960e37935c213dF95DEe484266b01042A1D0922`
-- Robinhood Chain (old): 1,000,000,000 GLC. Fixed supply.
+- Solana V1: 925,338,181 GLC. Fixed supply. No new coins can be minted. Being replaced by V2 through the swap, so it isn't counted in the total.
+- Robinhood Chain (old): 1,000,000,000 GLC. Fixed supply. Being replaced by V2 through the swap, so it isn't counted in the total.
 - Layer 1: maximum of 1,172,245,700 GLC. Exactly 1,000,000,000 GLC of the mined supply is locked in the treasury. Live total mined since genesis: https://chainz.cryptoid.info/glc/api.dws?q=totalcoins
 
 Price trackers often show outdated Goldcoin supply figures. The numbers here and on each chain's explorer are the ones to trust.
