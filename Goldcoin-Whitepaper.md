@@ -66,7 +66,7 @@ Holders on both chains can swap one for one into V2 at https://swap.goldcoinproj
 - Solana: only wallets in the V1 snapshot, taken December 17, can swap. Open until December 31.
 - Robinhood Chain: only wallets in the snapshot taken at block 140,604,212 on December 17 can swap. Open until January 1.
 - Don't move your old coins until you've swapped.
-- V2 that's never claimed stays where it is, untouched, until we announce what happens to it.
+- After the swaps close, the old coins that were swapped in will be sold into the old pools. Part of what that brings in goes into the V2 pools, paired with unclaimed V2. The rest repays costs from the V2 launch. Any other unclaimed V2 stays where it is until we announce what happens to it.
 
 ## Layer 1 Retirement
 
