@@ -1,6 +1,6 @@
 # Swarm Mint and Burn
 
-**Tested on test networks. Not live yet.**
+**Deployed on the main networks and paused. Not live yet.**
 Version 0.2, December 23, 2026
 
 This paper describes how Swarm will move GLC between Robinhood Chain and Solana. It replaces version 0.1, which was a proposal written before any code existed. The design got smaller and simpler once we built it.
@@ -127,15 +127,15 @@ The full system has run on Robinhood Chain testnet and Solana devnet, using test
 
 ## What happens next
 
-1. Deploy the burn contract and the gate on the main networks, with the gate paused.
-2. Move the Solana V2 mint authority to the gate, by multisig vote.
-3. Make one live move of 10,000 GLC and check it from both sides.
-4. Let Swarm use it within the limits above, and watch it closely.
+1. Done: the burn contract and the gate are deployed on the main networks, with the gate paused.
+2. Under way: our multisig has approved moving the Solana V2 mint authority to the gate. It takes effect after the 48 hour time lock.
+3. Next: a second multisig vote to unpause the gate, with the same 48 hour wait, and a final review before it runs.
+4. Then one live move of 10,000 GLC, checked from both sides. After that, Swarm uses it within the limits above, and we watch it closely.
 
 We'll add the contract addresses to this page when they are live.
 
 ## Status
 
-Tested on test networks. Not live. Swarm still refills its inventory without it.
+Deployed on the main networks and paused. Not live yet. Swarm still refills its inventory without it.
 
 Found a problem? Tell us in the Goldcoin Telegram development topic.
