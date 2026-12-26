@@ -16,8 +16,6 @@ It was originally forked from Feathercoin and then underwent several transformat
 
 In 2026 Goldcoin launched on Solana and Robinhood Chain. Those chains brought liquidity, wallets, and users that the Layer 1 never had on its own. Keeping a standalone chain alive means maintaining a core client, Electrum servers, and exchange support for a network that sees very little use. That cost is no longer justified, so Goldcoin is moving to the chains where people actually hold and trade it.
 
-We are not bound by convention and believe that experimentation is the best path for finding the formula of perfect money.
-
 ## Multi-Chain
 
 Goldcoin exists as a token on Solana and Robinhood Chain, two of the largest smart contract ecosystems in operation.
