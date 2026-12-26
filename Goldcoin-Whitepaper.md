@@ -14,7 +14,9 @@ Goldcoin was launched on May 14th, 2013 on the bitcointalk.org forum.
 
 It was originally forked from Feathercoin and then underwent several transformations. The final version of the chain is SegWit free, RBF free, and uses its own proprietary difficulty adjustment algorithm called Golden River. The network is protected by dual 51% defense systems that work together protecting the network from attack and harsh mining environments.
 
-In 2026 Goldcoin launched on Solana and Robinhood Chain. Those chains brought liquidity, wallets, and users that the Layer 1 never had on its own. Keeping a standalone chain alive means maintaining a core client, Electrum servers, and exchange support for a network that sees very little use. That cost is no longer justified, so Goldcoin is moving to the chains where people actually hold and trade it.
+In 2026 Goldcoin launched on Solana and Robinhood Chain. Those chains brought liquidity, wallets, and users that the Layer 1 never had on its own. Keeping a standalone chain alive means maintaining a core client, Electrum servers, and exchange support for a network that sees very little use.
+
+That cost is no longer justified, so Goldcoin is moving to the chains where people actually hold and trade it.
 
 ## Multi-Chain
 
