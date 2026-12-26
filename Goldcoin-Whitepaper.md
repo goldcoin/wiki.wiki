@@ -59,6 +59,16 @@ Satoshi fixed Bitcoin's supply because he couldn't find a fair way to adjust it 
 
 Price trackers often show outdated Goldcoin supply figures. The numbers here and on each chain's explorer are the ones to trust.
 
+## Swarm Mint and Burn
+
+Buyers have favored Solana GLC, so Swarm keeps selling on Solana and buying on Robinhood Chain to hold one price. That drains its Solana inventory, and trading alone can't refill it.
+
+Mint and burn moves supply instead. Swarm burns its own GLC on Robinhood Chain. Once that burn is final, the same amount is minted to Swarm on Solana. The total across both chains never goes up.
+
+Only Swarm uses it. Holders never send coins to it, connect a wallet to it, or approve anything for it. Anyone asking you to is a scammer.
+
+It is deployed on the main networks and paused. Not live yet. Full details: [Swarm Mint and Burn](https://github.com/goldcoin/wiki/wiki/Swarm-Mint-and-Burn-Whitepaper)
+
 ## V1 to V2 Swap
 
 Holders on both chains can swap one for one into V2 at https://swap.goldcoinproject.org. That's the only official swap page. Pick Solana or Robinhood Chain there.
